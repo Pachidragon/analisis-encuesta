@@ -5,6 +5,10 @@ El dataset usa versionado semántico: `MAJOR.MINOR.PATCH`.
 
 ## [Sin publicar]
 
+### Corregido
+
+- Los hashes de `data/provenance.json` se calculan con fin de línea normalizado (LF), igual que `scripts/checksums.py --check`: con `core.autocrlf=true` en Windows se hasheaban bytes CRLF y el CI en Linux fallaba con 7 salidas “CAMBIA”. `etl/utils.py:sha256_file` centraliza el cálculo y `tests/test_coherencia.py` valida `provenance.json` contra las salidas.
+
 ### Agregado
 
 - Cartel “🚧 Sitio en desarrollo · Versión de prueba, puede contener errores” en todas las páginas del sitio, controlado por `SITE_IN_DEVELOPMENT = True` en `scripts/site_config.py` (texto editable `t323` en `textos.md`). Mientras la bandera esté activa, todas las páginas incluyen `<meta name="robots" content="noindex, nofollow">` para que la maqueta no se indexe en buscadores.

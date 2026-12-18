@@ -3,12 +3,22 @@
 from __future__ import annotations
 
 import csv
+import hashlib
 import re
 import unicodedata
 from datetime import datetime
 from pathlib import Path
 
 from . import config
+
+
+def sha256_file(path: Path | str) -> str:
+    """SHA-256 del archivo con fin de línea normalizado a LF.
+
+    El hash no depende de si el archivo está en CRLF (Windows) o LF (Linux/CI).
+    """
+    data = Path(path).read_bytes().replace(b"\r\n", b"\n")
+    return hashlib.sha256(data).hexdigest()
 
 
 def read_csv(path: Path) -> list[list[str]]:

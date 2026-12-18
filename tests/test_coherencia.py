@@ -1,21 +1,13 @@
 # -*- coding: utf-8 -*-
 """Tests de coherencia entre versión, datos, QA, provenance y sitio."""
 import csv
-import hashlib
 import json
 import unittest
 from pathlib import Path
 
 from etl import __version__, config, run_all
+from etl.utils import sha256_file as sha256
 from scripts import build_site as site
-
-
-def sha256(path: Path) -> str:
-    h = hashlib.sha256()
-    with open(path, "rb") as f:
-        for chunk in iter(lambda: f.read(65536), b""):
-            h.update(chunk)
-    return h.hexdigest()
 
 
 def load_csv(path: Path) -> list[dict]:
@@ -111,6 +103,15 @@ class TestCifras(unittest.TestCase):
         paths = {r["path"] for r in datapackage["resources"]}
         self.assertIn("data/tipo_cambio_diario.csv", paths)
         self.assertIn("docs/data/explorador.json", paths)
+
+    def test_outputs_coinciden_con_provenance(self):
+        provenance = json.loads((config.DATA_DIR / "provenance.json").read_text(encoding="utf-8"))
+        self.assertTrue(provenance["outputs"])
+        for item in provenance["outputs"]:
+            with self.subTest(file=item["file"]):
+                path = config.DATA_DIR / item["file"]
+                self.assertTrue(path.exists(), item["file"])
+                self.assertEqual(sha256(path), item["sha256"], item["file"])
 
     def test_sin_mep_en_dataset(self):
         self.assertFalse(any("mep" in c.lower() for c in self.wide[0]))
