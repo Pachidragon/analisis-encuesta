@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Modelos · Encuesta WIGAR</title>
+  <meta name="description" content="Registro de sesiones y modelos que participaron en la construcción de la Encuesta WIGAR.">
+  <meta name="author" content="Encuesta WIGAR">
+  <meta name="theme-color" content="#1b0740">
+  <link rel="canonical" href="https://pachidragon.github.io/analisis-encuesta/modelos.html">
+  <meta name="robots" content="noindex, nofollow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="Encuesta WIGAR">
+  <meta property="og:title" content="Modelos · Encuesta WIGAR">
+  <meta property="og:description" content="Registro de sesiones y modelos que participaron en la construcción de la Encuesta WIGAR.">
+  <meta property="og:url" content="https://pachidragon.github.io/analisis-encuesta/modelos.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Modelos · Encuesta WIGAR">
+  <meta name="twitter:description" content="Registro de sesiones y modelos que participaron en la construcción de la Encuesta WIGAR.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <div class="dev-banner">🚧 Sitio en desarrollo · Versión de prueba, puede contener errores</div>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">Encuesta WIGAR</a>
+    <nav aria-label="Navegación principal"><a href="index.html">Tablero</a><a href="datasets.html">Datasets</a><a href="codebook.html">Codebook</a><a href="metodologia.html">Metodología</a><a href="privacidad.html">Privacidad</a><a href="proceso.html">Proceso</a><a href="https://github.com/Pachidragon/analisis-encuesta">GitHub</a></nav>
+  </header>
+  <main id="contenido" tabindex="-1">
+    <section class="prose"><h1>Modelos y herramientas</h1>
+<p>Registro de los modelos de IA usados para construir y mantener este repositorio. Toda sesión que modifique datos, ETL o documentación agrega una fila.</p>
+<h2>Convenciones</h2>
+<ul>
+<li><strong>Harness</strong>: OpenCode.</li>
+<li><strong>Modelo</strong>: nombre y versión exactos.</li>
+<li><strong>Alcance</strong>: qué se hizo.</li>
+<li><strong>Artefactos</strong>: archivos creados o modificados.</li>
+</ul>
+<h2>Registro</h2>
+<table><thead><tr><th>Fecha</th><th>Modelo</th><th>Proveedor</th><th>Alcance</th><th>Artefactos</th></tr></thead><tbody>
+<tr><td>2026-12-10</td><td>DeepSeek V4.1 Flash 1017</td><td>opencode-go</td><td>Revisión del estado, definición de alcance, ETL v0.1, QA, tests y sitio</td><td><code>etl/</code>, <code>data/</code>, <code>qa/</code>, <code>docs/</code>, <code>tests/</code>, <code>scripts/</code></td></tr>
+<tr><td>2026-12-10</td><td>DeepSeek V4.1 Flash 1017</td><td>opencode-go</td><td>v0.2: 10 variables nuevas, fix de registro 2024, navegación por temas, selector de año y síntesis</td><td><code>etl/</code>, <code>data/</code>, <code>docs/</code>, <code>scripts/</code>, <code>tests/</code></td></tr>
+<tr><td>2026-12-10</td><td>DeepSeek V4.1 Flash 1017</td><td>opencode-go</td><td>v0.3: salarios solo con dólar oficial, remoción de MEP y rediseño visual</td><td><code>etl/</code>, <code>data/</code>, <code>docs/</code>, <code>scripts/</code>, <code>tests/</code></td></tr>
+<tr><td>2026-12-10</td><td>DeepSeek V4.1 Flash 1017</td><td>opencode-go</td><td>Bienvenida al inicio del Tablero, marca “Dólar oficial” debajo de los gráficos salariales y fix de acentos</td><td><code>scripts/</code>, <code>docs/</code>, <code>tests/</code>, <code>CHANGELOG.md</code></td></tr>
+<tr><td>2026-12-11</td><td>DeepSeek V4.1 Flash 1017</td><td>opencode-go</td><td>Recursos externos: informes y podcast Notas del parche con miniaturas automáticas de YouTube</td><td><code>scripts/</code>, <code>docs/</code>, <code>tests/</code>, <code>CHANGELOG.md</code></td></tr>
+<tr><td>2026-12-11</td><td>DeepSeek V4.1 Flash 1017</td><td>opencode-go</td><td>Textos del Tablero centralizados en <code>textos.md</code> con tags visibles para revisión manual</td><td><code>textos.md</code>, <code>scripts/</code>, <code>tests/</code>, <code>docs/</code>, <code>AGENTS.md</code></td></tr>
+<tr><td>2026-12-11</td><td>DeepSeek V4.1 Flash 1017</td><td>opencode-go</td><td>Revisión de textos, baja de Síntesis, gráficos de salario y modalidad por seniority</td><td><code>textos.md</code>, <code>scripts/</code>, <code>tests/</code>, <code>docs/</code></td></tr>
+<tr><td>2026-12-14</td><td>DeepSeek V4.1 Flash 1017</td><td>opencode-go</td><td>Procesamiento de instrucciones de revisión: KPIs fuera, explicaciones de mediana y violencia, escala 1-5, evolución por área, cruces de comunidad, pie de página y reubicación del bloque de bienvenida</td><td><code>textos.md</code>, <code>scripts/</code>, <code>tests/</code>, <code>docs/</code>, <code>CHANGELOG.md</code></td></tr>
+<tr><td>2026-12-15</td><td>DeepSeek V4.1 Flash 1017</td><td>opencode-go</td><td>Explorador de cruces en el Tablero: JSON derivado con variables homologadas, tabla dinámica de dos ejes, métricas, tramos de salario, provincia, filtro de industria, CSV</td><td><code>textos.md</code>, <code>scripts/</code>, <code>tests/</code>, <code>docs/</code>, <code>CHANGELOG.md</code>, <code>AGENTS.md</code></td></tr>
+<tr><td>2026-12-15</td><td>DeepSeek V4.1 Flash 1017</td><td>opencode-go</td><td>Explorador a página propia (<code>explorador.html</code>) abierta en pestaña nueva; datos embebidos en JS para funcionar sin servidor</td><td><code>textos.md</code>, <code>scripts/</code>, <code>tests/</code>, <code>docs/</code>, <code>CHANGELOG.md</code>, <code>AGENTS.md</code></td></tr>
+<tr><td>2026-12-15</td><td>DeepSeek V4.1 Flash 1017</td><td>opencode-go</td><td>Nueva variable <code>estado_formacion_vj_h</code> (dataset 49 columnas, v0.4.0) y ajustes del explorador: solo industria, sin recuento ni CSV, totales en %, nuevos cruces sugeridos</td><td><code>etl/</code>, <code>data/</code>, <code>qa/</code>, <code>textos.md</code>, <code>scripts/</code>, <code>tests/</code>, <code>docs/</code>, <code>CHANGELOG.md</code>, <code>AGENTS.md</code>, <code>README.md</code>, <code>datapackage.json</code></td></tr>
+<tr><td>2026-12-15</td><td>DeepSeek V4.1 Flash 1017</td><td>opencode-go</td><td>Renombre: “Explorador de variables” y “Combinaciones sugeridas”</td><td><code>textos.md</code>, <code>scripts/</code>, <code>tests/</code>, <code>docs/</code>, <code>CHANGELOG.md</code>, <code>AGENTS.md</code></td></tr>
+<tr><td>2026-12-15</td><td>DeepSeek V4.1 Flash 1017</td><td>opencode-go</td><td>Flechas en los botones de métrica (% por fila →, % por columna ↓)</td><td><code>textos.md</code>, <code>docs/</code>, <code>CHANGELOG.md</code></td></tr>
+<tr><td>2026-12-15</td><td>DeepSeek V4.1 Flash 1017</td><td>opencode-go</td><td>Flecha de métrica como ícono SVG con color del tema, más visible que el glifo de texto</td><td><code>scripts/</code>, <code>textos.md</code>, <code>tests/</code>, <code>docs/</code>, <code>CHANGELOG.md</code></td></tr>
+<tr><td>2026-12-16</td><td>DeepSeek V4.1 Flash 1214</td><td>opencode-go</td><td>Bloque 07 “Caracterización Socio-Demográfica” (2025) con muestra de 418 personas y gráficos de género, edad, jurisdicción, nivel educativo y forma de trabajo</td><td><code>textos.md</code>, <code>scripts/build_site.py</code>, <code>docs/</code>, <code>tests/test_site.py</code>, <code>CHANGELOG.md</code>, <code>AGENTS.md</code></td></tr>
+<tr><td>2026-12-16</td><td>DeepSeek V4.1 Flash 1214</td><td>opencode-go</td><td>Bloque 08 “Formación” (2025, n=418): vía de aprendizaje, formación de grado por género, tipo de institución e instituciones; nueva variable <code>tipo_institucion_formacion_h</code>, long <code>via_aprendizaje</code> y agregado de instituciones (v0.5.0, 50 columnas)</td><td><code>etl/</code>, <code>data/</code>, <code>qa/</code>, <code>textos.md</code>, <code>scripts/build_site.py</code>, <code>docs/</code>, <code>tests/</code>, <code>CHANGELOG.md</code>, <code>AGENTS.md</code>, <code>README.md</code>, <code>datapackage.json</code></td></tr>
+<tr><td>2026-12-16</td><td>DeepSeek V4.1 Flash 1214</td><td>opencode-go</td><td>Condiciones de trabajo (reemplaza Clima laboral) con pluriempleo, empresa, contratación, aportes, jornada, derechos, protocolo; ampliaciones en Paridad, Roles (selector de hasta 3 áreas), Caracterización, Salarios y Comunidad; 7 variables nuevas 2025 y long <code>accion_genero</code> (v0.6.0, 57 columnas)</td><td><code>etl/</code>, <code>data/</code>, <code>qa/</code>, <code>textos.md</code>, <code>scripts/build_site.py</code>, <code>docs/</code>, <code>tests/</code>, <code>CHANGELOG.md</code>, <code>AGENTS.md</code>, <code>README.md</code>, <code>datapackage.json</code></td></tr>
+<tr><td>2026-12-16</td><td>DeepSeek V4.1 Flash 1214</td><td>opencode-go</td><td>Ajustes visuales del Tablero: separación entre tarjetas de gráfico, textos a ancho completo, tarjetas de temas ocultas sin datos para el año elegido, “Quiero verlo todo” al final de los tópicos, nuevas consignas de Caracterización y Formación, chips de tags ocultos</td><td><code>scripts/build_site.py</code>, <code>textos.md</code>, <code>tests/test_textos.py</code>, <code>docs/</code></td></tr>
+<tr><td>2026-12-16</td><td>DeepSeek V4.1 Flash 1214</td><td>opencode</td><td>Correcciones de coherencia (v0.6.1): conteos dinámicos en Datasets, cobertura sobre base de análisis, versión única, compatibilidad Python 3.10, privacidad alineada, <code>n</code> en textos como placeholders, provenance/datapackage ampliados, CI con lint y matriz de Python, tests de coherencia</td><td><code>etl/__init__.py</code>, <code>etl/run_all.py</code>, <code>etl/dictionary.py</code>, <code>etl/mappings.py</code>, <code>etl/salary.py</code>, <code>scripts/build_site.py</code>, <code>scripts/fetch_fx.py</code>, <code>scripts/make_qa_sample.py</code>, <code>textos.md</code>, <code>tests/</code>, <code>.github/workflows/ci.yml</code>, <code>pyproject.toml</code>, <code>CITATION.cff</code>, <code>data/</code>, <code>qa/</code>, <code>docs/</code>, <code>CHANGELOG.md</code>, <code>README.md</code>, <code>AGENTS.md</code>, <code>datapackage.json</code></td></tr>
+<tr><td>2026-12-16</td><td>DeepSeek V4.1 Flash 1214</td><td>opencode</td><td>Fase 3: división de <code>build_site.py</code> en módulos <code>site_*</code> sin cambiar <code>docs/</code>; mejoras de accesibilidad y metadatos (description, canonical, Open Graph, Twitter Card, skip link, <code>aria-current</code>, foco visible, scope en tablas, reduced motion, favicon, <code>robots.txt</code>, <code>sitemap.xml</code>)</td><td><code>scripts/build_site.py</code>, <code>scripts/site_config.py</code>, <code>scripts/site_data.py</code>, <code>scripts/site_text.py</code>, <code>scripts/site_explorer.py</code>, <code>scripts/site_charts.py</code>, <code>scripts/site_topics.py</code>, <code>scripts/site_pages.py</code>, <code>scripts/site_markdown.py</code>, <code>scripts/site_assets.py</code>, <code>tests/test_textos.py</code>, <code>tests/test_site.py</code>, <code>docs/</code>, <code>docs/decisiones.md</code>, <code>docs/modelos.md</code>, <code>docs/proceso.md</code>, <code>CHANGELOG.md</code>, <code>AGENTS.md</code></td></tr>
+<tr><td>2026-12-18</td><td>DeepSeek V4.1 Flash 1214</td><td>opencode</td><td>Cartel “Sitio en desarrollo” y <code>noindex</code> en todas las páginas; preparación del repo para publicar la maqueta en GitHub Pages (<code>.gitignore</code> para cachés)</td><td><code>scripts/site_config.py</code>, <code>scripts/site_pages.py</code>, <code>scripts/site_assets.py</code>, <code>tests/test_site.py</code>, <code>textos.md</code>, <code>.gitignore</code>, <code>docs/</code>, <code>docs/decisiones.md</code>, <code>docs/modelos.md</code>, <code>CHANGELOG.md</code></td></tr>
+<tr><td>2026-12-04</td><td>Por confirmar</td><td>Por confirmar</td><td>Crosswalk de columnas y mapeo inicial</td><td><code>mapeo/</code></td></tr>
+</tbody></table>
+<h2>Notas</h2>
+<ul>
+<li>El trabajo de <code>mapeo/</code> es anterior a esta sesión y no dejó registro del modelo usado. Completar cuando se confirme.</li>
+<li>Este registro no es una garantía de calidad: es provenance. Los tests y el reporte de calidad son la verificación.</li>
+</ul></section>
+  </main>
+  <footer>
+    <p>v0.6.1 · Datos CC BY 4.0 · Código MIT · <a href="https://github.com/Pachidragon/analisis-encuesta">Repositorio</a><br>Desarrollado por Paz Rozen. Se han utilizado modelos de IA para el desarrollo; podés consultar su uso <a href="modelos.html">aquí</a>.</p>
+    <p><a href="decisiones.html">Decisiones</a> · <a href="modelos.html">Modelos</a> · <a href="glosario.html">Glosario</a></p>
+  </footer>
+</body>
+</html>

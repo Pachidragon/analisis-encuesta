@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Decisiones · Encuesta WIGAR</title>
+  <meta name="description" content="Registro de decisiones metodológicas y técnicas del proyecto Encuesta WIGAR.">
+  <meta name="author" content="Encuesta WIGAR">
+  <meta name="theme-color" content="#1b0740">
+  <link rel="canonical" href="https://pachidragon.github.io/analisis-encuesta/decisiones.html">
+  <meta name="robots" content="noindex, nofollow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="Encuesta WIGAR">
+  <meta property="og:title" content="Decisiones · Encuesta WIGAR">
+  <meta property="og:description" content="Registro de decisiones metodológicas y técnicas del proyecto Encuesta WIGAR.">
+  <meta property="og:url" content="https://pachidragon.github.io/analisis-encuesta/decisiones.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Decisiones · Encuesta WIGAR">
+  <meta name="twitter:description" content="Registro de decisiones metodológicas y técnicas del proyecto Encuesta WIGAR.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <div class="dev-banner">🚧 Sitio en desarrollo · Versión de prueba, puede contener errores</div>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">Encuesta WIGAR</a>
+    <nav aria-label="Navegación principal"><a href="index.html">Tablero</a><a href="datasets.html">Datasets</a><a href="codebook.html">Codebook</a><a href="metodologia.html">Metodología</a><a href="privacidad.html">Privacidad</a><a href="proceso.html">Proceso</a><a href="https://github.com/Pachidragon/analisis-encuesta">GitHub</a></nav>
+  </header>
+  <main id="contenido" tabindex="-1">
+    <section class="prose"><h1>Decisiones</h1>
+<p>Decisiones cerradas, con alternativas y consecuencias. Formato ADR liviano.</p>
+<table><thead><tr><th>Fecha</th><th>Decisión</th><th>Alternativas</th><th>Motivo</th><th>Consecuencia</th></tr></thead><tbody>
+<tr><td>2026-12-10</td><td>Publicar un dataset público de microdatos anonimizados</td><td>Publicar solo agregados; no publicar</td><td>La encuesta es anónima y el proyecto ya es de visión pública</td><td>Se remueven texto libre y cuasi-identificadores; queda un riesgo residual documentado</td></tr>
+<tr><td>2026-12-10</td><td>Incluir las cinco olas con <code>calidad_ola</code></td><td>Solo 2023-2025; excluir 2022b</td><td>Máxima cobertura histórica, con transparencia sobre calidad</td><td>2022a y 2022b no deben usarse como puntos de tendencia sin salvedades</td></tr>
+<tr><td>2026-12-10</td><td>Salario en USD/hora con dólar oficial</td><td>MEP; ARS real</td><td>Unificar criterio y simplificar el dataset</td><td>Una columna de salario; MEP se removió de los cálculos</td></tr>
+<tr><td>2026-12-10</td><td>No imputar salarios; marcar outliers</td><td>Imputar con media/mediana; convertir mensual a hora por assumption</td><td>Evitar inventar datos</td><td>Cobertura salarial parcial y medias sesgadas hacia quienes respondieron bien</td></tr>
+<tr><td>2026-12-10</td><td>2022b conserva códigos y deja vacías las homologaciones no decodificables</td><td>Inferir etiquetas por distribución</td><td>No hay formulario original; inferir sería adivinar</td><td>Género, provincia, educación, seniority y moneda quedan vacíos en 2022b</td></tr>
+<tr><td>2026-12-10</td><td>2022a entra como contexto, no como tendencia</td><td>Excluirla; incluirla sin advertencia</td><td>n=54 y sin edad ni área cerrada</td><td><code>calidad_ola = baja</code></td></tr>
+<tr><td>2026-12-10</td><td>Datos CC BY 4.0; código MIT</td><td>CC BY-SA; CC0; GPL</td><td>CC BY permite uso amplio con atribución; MIT es simple para código</td><td>Hay que citar el dataset</td></tr>
+<tr><td>2026-12-10</td><td>Sitio estático en <code>docs/</code> con GitHub Pages</td><td>MkDocs; Jekyll; sitio aparte</td><td>Cero dependencias y deploy simple</td><td>El sitio se regenera con <code>python scripts/build_site.py</code></td></tr>
+<tr><td>2026-12-10</td><td>Raw fuera del repositorio público</td><td>Publicar raw anonimizado; publicar raw completo</td><td>El raw tiene texto libre y cuasi-identificadores</td><td>El repo público no permite reproducir desde el raw; sí desde el dataset publicado</td></tr>
+<tr><td>2026-12-10</td><td>El parser de salario usa la moneda declarada como pista</td><td>Inferir solo por magnitud</td><td>reduce falsos USD/ARS</td><td>Los montos dudosos se marcan <code>outlier</code></td></tr>
+<tr><td>2026-12-14</td><td>Mostrar la conformidad salarial como barra apilada 1-5 y sumar cruces de comunidad</td><td>Barras verticales por valor; solo porcentajes simples</td><td>Hacer visible la escala completa y la relación entre variables</td><td>Cada cruce declara su denominador y muestra <code>n</code> en la leyenda o el pie</td></tr>
+<tr><td>2026-12-15</td><td>Explorador de cruces con variables homologadas y JSON derivado</td><td>Tabla estática precalculada; cargar el CSV completo en el cliente</td><td>Explorar cualquier par de variables sin inflar el sitio</td><td><code>docs/data/explorador.json</code> (~300 KB) se carga diferido; sin <code>resp_id</code> ni salario puntual</td></tr>
+<tr><td>2026-12-15</td><td>Mostrar todas las celdas del explorador, incluso con 1-4 casos</td><td>Ocultar celdas chicas (&lt;5 o &lt;10)</td><td>Decisión del usuario: transparencia total</td><td>Las celdas con menos de 5 casos se marcan en gris tenue y con asterisco</td></tr>
+<tr><td>2026-12-15</td><td>Explorador en página propia (<code>explorador.html</code>) abierta en pestaña nueva y datos en <code>explorador-data.js</code></td><td>Mantenerlo embebido en el Tablero; cargar el JSON con <code>fetch</code></td><td>Más espacio para la tabla y funciona abriendo el sitio desde el disco sin servidor</td><td>El Tablero solo muestra un acceso; hay que regenerar el sitio con <code>build_site.py</code></td></tr>
+<tr><td>2026-12-15</td><td>Agregar <code>estado_formacion_vj_h</code> al dataset (49 columnas)</td><td>Dejar afuera la formación o usar solo <code>estado_educativo_h</code></td><td>El cruce pedido (género × formación de grado en videojuegos) no tenía variable publicada</td><td>Se homologan 2023-2024 (formación específica en videojuegos) con 2025 (¿finalizaste la carrera de grado?) en completa / en_curso / interrumpida / no_aplica; 2024 queda con pocos casos válidos</td></tr>
+<tr><td>2026-12-15</td><td>Explorador con % por fila y % por columna, solo industria, totales en %</td><td>Mantener recuento y descarga CSV</td><td>Decisión del usuario: leer proporciones dentro del sector</td><td>Se quitó el filtro de industria (siempre activo) y la descarga CSV; el total de cada fila/columna indica 100%</td></tr>
+<tr><td>2026-12-16</td><td>Muestra de análisis 2025 = 418 personas (<code>situacion_laboral</code> en <code>trabaja</code> o <code>trabajo_reciente</code>)</td><td>Usar las 501 respuestas; usar solo quienes trabajan (373)</td><td>Criterio del usuario: encuesta respondida por 501, muestra no probabilística por conveniencia de 373 ocupados/as + 45 desempleados/as hace 6 meses o menos</td><td>Los gráficos de los bloques 07 y 08 calculan porcentajes sobre 418; no se modificó el dataset publicado, que conserva las 501 filas 2025</td></tr>
+<tr><td>2026-12-16</td><td>Agregar <code>tipo_institucion_formacion_h</code> al wide y <code>via_aprendizaje</code> al long; instituciones solo como agregado</td><td>Publicar la institución por respuesta; dejar las variables fuera del dataset</td><td>El panel Formación necesita datos disponibles para <code>build_site.py</code> sin los CSV crudos; la institución por persona está prohibida en microdatos</td><td>Dataset wide pasa a 50 columnas; <code>data/instituciones_formacion_2025.csv</code> contiene solo institución y menciones, sin <code>resp_id</code></td></tr>
+<tr><td>2026-12-16</td><td>Renombrar “Clima laboral” a <strong>Condiciones de trabajo</strong> y ampliar el panel</td><td>Mantener el nombre anterior y crear un panel separado</td><td>El panel ahora cubre pluriempleo, empresa, contratación, aportes, jornada y derechos laborales además del clima</td><td>El ancla pasa de <code>#clima</code> a <code>#condiciones</code>; se conservan los gráficos previos de conformidad, violencia, conciliación y protocolo</td></tr>
+<tr><td>2026-12-16</td><td>Agregar variables 2025 de condiciones, horas extras, acciones de género y sentido de comunidad (wide 57 columnas; long con <code>accion_genero</code>)</td><td>Calcular esos gráficos fuera del dataset o publicar la respuesta abierta de comunidad</td><td>El sitio se construye desde <code>data/</code> sin los CSV crudos; el texto original de comunidad no debe publicarse</td><td>Nuevas variables <code>actividad_empresa_h</code>, <code>origen_empresa_h</code>, <code>tipo_aporte_h</code>, <code>aportes_jubilatorios_h</code>, <code>horas_extras_h</code>, <code>conformidad_contratacion_1_5</code> y <code>sentido_comunidad_h</code> categorizada</td></tr>
+<tr><td>2026-12-16</td><td>Ocultar los chips de tags por el momento y ocultar tarjetas de temas sin datos para el año elegido</td><td>Mantener los chips visibles; mostrar tarjetas vacías</td><td>Pedido de revisión visual del usuario</td><td><code>SHOW_TEXT_TAGS = False</code> en <code>scripts/build_site.py</code>; “Quiero verlo todo” queda siempre visible y último entre los tópicos, antes del explorador</td></tr>
+<tr><td>2026-12-16</td><td>Cobertura salarial, outliers y missingness sobre la base de análisis (<code>trabaja</code> o <code>trabajo_reciente</code>)</td><td>Calcularlos sobre todas las respuestas</td><td>Coherencia con la muestra de análisis 2025 y con la advertencia de filtrar antes de calcular porcentajes</td><td>Se muestran respuestas totales y base; cobertura 2025 70,8% (296/418) contra 59,1% (296/501)</td></tr>
+<tr><td>2026-12-16</td><td>Versión única en <code>etl/__init__.py</code> (<code>__version__</code>)</td><td>Mantener constantes separadas en cada script</td><td>Evitar deriva entre dataset, sitio, <code>pyproject.toml</code> y <code>CITATION.cff</code></td><td><code>run_all.py</code> y <code>build_site.py</code> importan la versión; <code>tests/test_coherencia.py</code> valida todos los archivos</td></tr>
+<tr><td>2026-12-16</td><td>Mantener visibles las celdas de 1-4 casos en el explorador y alinear <code>privacidad.md</code></td><td>Suprimir celdas con n&lt;5; ocultarlas</td><td>Decisión previa de transparencia total</td><td><code>privacidad.md</code> documenta la marca gris + asterisco y el riesgo residual asumido; sin <code>resp_id</code> ni salario puntual en el explorador</td></tr>
+<tr><td>2026-12-16</td><td>Renombrar el grupo “Clima” a “Condiciones” en diccionario, codebook y explorador</td><td>Mantener “Clima” en el diccionario</td><td>Consistencia con el panel público “Condiciones de trabajo”</td><td>Cambia <code>data/diccionario.csv</code> y el <code>explorador.json</code>; los valores de las variables no cambian</td></tr>
+<tr><td>2026-12-16</td><td>Dividir <code>scripts/build_site.py</code> en módulos <code>site_*</code> y dejar <code>build_site.py</code> como fachada</td><td>Mantener un archivo único de 3.300 líneas; usar un paquete aparte</td><td>Facilitar mantenimiento y revisión sin cambiar la salida publicada</td><td><code>build_site.py</code> reexporta la API pública y conserva <code>python scripts/build_site.py</code>; el refactor se validó comparando hashes de <code>docs/</code> antes y después (0 cambios)</td></tr>
+<tr><td>2026-12-18</td><td>Aviso “Sitio en desarrollo” y <code>noindex</code> en todas las páginas mientras sea maqueta</td><td>Publicar sin aviso; banner solo en la portada; bloquear con <code>robots.txt</code></td><td>Mostrar el sitio como maqueta sin que se confunda con la versión final ni se indexe en buscadores</td><td><code>SITE_IN_DEVELOPMENT = True</code> en <code>scripts/site_config.py</code> agrega el cartel <code>dev-banner</code> (texto editable <code>t323</code> en <code>textos.md</code>) y <code>&lt;meta name=&quot;robots&quot; content=&quot;noindex, nofollow&quot;&gt;</code> en todas las páginas; <code>robots.txt</code> sigue permitiendo el rastreo para que los buscadores lean el <code>noindex</code>; poner la constante en <code>False</code> y regenerar para publicar la versión final</td></tr>
+<tr><td>2026-12-16</td><td>Sumar metadatos y accesibilidad base en todas las páginas</td><td>Dejar solo el <code>&lt;title&gt;</code> y el HTML mínimo</td><td>Mejorar la indexación y el uso con teclado o lectores de pantalla</td><td>Cada página incluye <code>meta description</code>, canonical, Open Graph, Twitter Card, favicon, skip link, <code>aria-current</code>, foco visible, tablas con <code>scope</code> y respeto a <code>prefers-reduced-motion</code>; se publican <code>robots.txt</code> y <code>sitemap.xml</code></td></tr>
+</tbody></table></section>
+  </main>
+  <footer>
+    <p>v0.6.1 · Datos CC BY 4.0 · Código MIT · <a href="https://github.com/Pachidragon/analisis-encuesta">Repositorio</a><br>Desarrollado por Paz Rozen. Se han utilizado modelos de IA para el desarrollo; podés consultar su uso <a href="modelos.html">aquí</a>.</p>
+    <p><a href="decisiones.html">Decisiones</a> · <a href="modelos.html">Modelos</a> · <a href="glosario.html">Glosario</a></p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Explorador de variables · Encuesta WIGAR</title>
+  <meta name="description" content="Explorador interactivo de variables de la Encuesta WIGAR para 2023, 2024 y 2025.">
+  <meta name="author" content="Encuesta WIGAR">
+  <meta name="theme-color" content="#1b0740">
+  <link rel="canonical" href="https://pachidragon.github.io/analisis-encuesta/explorador.html">
+  <meta name="robots" content="noindex, nofollow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="Encuesta WIGAR">
+  <meta property="og:title" content="Explorador de variables · Encuesta WIGAR">
+  <meta property="og:description" content="Explorador interactivo de variables de la Encuesta WIGAR para 2023, 2024 y 2025.">
+  <meta property="og:url" content="https://pachidragon.github.io/analisis-encuesta/explorador.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Explorador de variables · Encuesta WIGAR">
+  <meta name="twitter:description" content="Explorador interactivo de variables de la Encuesta WIGAR para 2023, 2024 y 2025.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="assets/app.js" defer></script>
+  <script src="assets/explorador-data.js" defer></script>
+  <script src="assets/explorador.js" defer></script>
+</head>
+<body>
+  <div class="dev-banner">🚧 Sitio en desarrollo · Versión de prueba, puede contener errores</div>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">Encuesta WIGAR</a>
+    <nav aria-label="Navegación principal"><a href="index.html">Tablero</a><a href="datasets.html">Datasets</a><a href="codebook.html">Codebook</a><a href="metodologia.html">Metodología</a><a href="privacidad.html">Privacidad</a><a href="proceso.html">Proceso</a><a href="https://github.com/Pachidragon/analisis-encuesta">GitHub</a></nav>
+  </header>
+  <main id="contenido" tabindex="-1">
+    <div id="global-controls" class="global-controls" role="group" aria-label="Filtros globales"><div class="year-control"><span class="year-label">Año seleccionado</span><div class="segmented" role="group" aria-label="Año"><button type="button" class="segmented-btn" data-year-selector="2023" aria-pressed="false">2023</button><button type="button" class="segmented-btn" data-year-selector="2024" aria-pressed="false">2024</button><button type="button" class="segmented-btn is-active" data-year-selector="2025" aria-pressed="true">2025</button></div></div></div><div class="explorador-head"><a href="index.html#temas" class="back-link">← Volver al tablero</a><p class="eyebrow">Explorador</p><h1>Explorador de variables</h1><p class="lead">Elegí una variable para las filas y otra para las columnas y mirá cómo se cruzan las respuestas del año seleccionado. Sirve para explorar relaciones; no reemplaza a los gráficos del informe.</p></div>
+<section id="explorador" class="explorador" data-explorador>
+  <div class="expl-controls">
+    <label class="expl-field"><span>Eje Y (filas)</span><select data-expl-y></select></label>
+    <button type="button" class="expl-swap" data-expl-swap aria-label="Invertir ejes" title="Invertir ejes">⇄</button>
+    <label class="expl-field"><span>Eje X (columnas)</span><select data-expl-x></select></label>
+  </div>
+  <div class="expl-controls expl-controls-sub">
+    <div class="segmented" role="group" aria-label="Métrica">
+      <button type="button" class="segmented-btn is-active" data-expl-metric="row"><span>% por fila</span><svg class="expl-arrow" viewBox="0 0 18 18" aria-hidden="true"><path d="M2.5 9h12M10 4.5 14.5 9 10 13.5"/></svg></button>
+      <button type="button" class="segmented-btn" data-expl-metric="col"><span>% por columna</span><svg class="expl-arrow expl-arrow-down" viewBox="0 0 18 18" aria-hidden="true"><path d="M2.5 9h12M10 4.5 14.5 9 10 13.5"/></svg></button>
+    </div>
+    <div class="expl-actions">
+      <button type="button" class="button secondary" data-expl-reset>Restablecer</button>
+    </div>
+  </div>
+  <div class="expl-presets">
+    <span class="expl-presets-label">Combinaciones sugeridas</span>
+    <button type="button" class="expl-preset" data-expl-preset-y="genero_h" data-expl-preset-x="seniority_h">Género × Seniority</button><button type="button" class="expl-preset" data-expl-preset-y="genero_h" data-expl-preset-x="violencia">Género × Violencia laboral</button><button type="button" class="expl-preset" data-expl-preset-y="genero_h" data-expl-preset-x="estado_formacion_vj_h">Género × Estado de la formación de grado en videojuegos</button><button type="button" class="expl-preset" data-expl-preset-y="genero_h" data-expl-preset-x="area_principal_h">Género × Área principal</button><button type="button" class="expl-preset" data-expl-preset-y="genero_h" data-expl-preset-x="equidad_salarial_h">Género × Equidad salarial</button>
+  </div>
+  <div class="table-wrap expl-table-wrap" data-expl-table aria-live="polite">
+    <p class="muted expl-status">Cargando tabla…</p>
+  </div>
+  <p class="muted expl-note" data-expl-note></p>
+  <script type="application/json" id="explorador-config">{"src": "data/explorador.json", "fields": ["ola", "trabaja_industria", "genero_h", "grupo_etario", "provincia_h", "nivel_educativo_h", "estado_formacion_vj_h", "relacion_trabajo_h", "jornada_h", "presencialidad_h", "area_principal_h", "seniority_h", "situacion_registro_h", "tipo_contrato_h", "multiempleo", "salary_band", "conformidad_sueldo_1_5", "equidad_salarial_h", "obra_social_h", "tiene_beneficios", "violencia", "protocolo_genero_h", "conciliacion_dificil", "liderazgo_genero_h", "comunidad", "game_jam_h", "juegos_publicados_h", "ingresos_publicacion_h"], "default": ["genero_h", "seniority_h"], "i18n": {"note": "Año {year} · n válido: 418 · {filtro}", "lowNote": "Las celdas con menos de 5 casos se muestran en gris tenue y con *.", "industry": "Solo quienes trabajan en la industria", "empty": "No hay casos para esta combinación en {year}.", "error": "No se pudo cargar la tabla. Recargá la página.", "loading": "Cargando tabla…", "corner": "Y ↓ / X →", "total": "Total"}}</script>
+</section>
+
+  </main>
+  <footer>
+    <p>v0.6.1 · Datos CC BY 4.0 · Código MIT · <a href="https://github.com/Pachidragon/analisis-encuesta">Repositorio</a><br>Desarrollado por Paz Rozen. Se han utilizado modelos de IA para el desarrollo; podés consultar su uso <a href="modelos.html">aquí</a>.</p>
+    <p><a href="decisiones.html">Decisiones</a> · <a href="modelos.html">Modelos</a> · <a href="glosario.html">Glosario</a></p>
+  </footer>
+</body>
+</html>

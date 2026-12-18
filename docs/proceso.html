@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proceso · Encuesta WIGAR</title>
+  <meta name="description" content="Proceso de construcción, control de calidad y decisiones del dataset de la Encuesta WIGAR.">
+  <meta name="author" content="Encuesta WIGAR">
+  <meta name="theme-color" content="#1b0740">
+  <link rel="canonical" href="https://pachidragon.github.io/analisis-encuesta/proceso.html">
+  <meta name="robots" content="noindex, nofollow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="Encuesta WIGAR">
+  <meta property="og:title" content="Proceso · Encuesta WIGAR">
+  <meta property="og:description" content="Proceso de construcción, control de calidad y decisiones del dataset de la Encuesta WIGAR.">
+  <meta property="og:url" content="https://pachidragon.github.io/analisis-encuesta/proceso.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Proceso · Encuesta WIGAR">
+  <meta name="twitter:description" content="Proceso de construcción, control de calidad y decisiones del dataset de la Encuesta WIGAR.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <div class="dev-banner">🚧 Sitio en desarrollo · Versión de prueba, puede contener errores</div>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">Encuesta WIGAR</a>
+    <nav aria-label="Navegación principal"><a href="index.html">Tablero</a><a href="datasets.html">Datasets</a><a href="codebook.html">Codebook</a><a href="metodologia.html">Metodología</a><a href="privacidad.html">Privacidad</a><a href="proceso.html" class="active" aria-current="page">Proceso</a><a href="https://github.com/Pachidragon/analisis-encuesta">GitHub</a></nav>
+  </header>
+  <main id="contenido" tabindex="-1">
+    <section class="prose"><h1>Proceso del proyecto</h1>
+<p>Bitácora de lo que pasó y por qué. Las decisiones cerradas están en <a href="decisiones.md"><code>decisiones.md</code></a>.</p>
+<h2>2026-12-04 — Mapeo inicial</h2>
+<ul>
+<li>Se revisaron los cinco CSV de <code>bases de datos/</code>.</li>
+<li>Se armó <code>mapeo/build_crosswalk.py</code> y el crosswalk de 136 variables canónicas.</li>
+<li>Se identificaron los problemas estructurales: 2022b codificada, salarios heterogéneos, denominadores distintos, 2022a sin edad.</li>
+<li>El crosswalk quedó como documentación, no como dataset.</li>
+</ul>
+<h2>2026-12-10 — Revisión y cambio de alcance</h2>
+<ul>
+<li>Se revisó el estado: solo había mapeo, ningún dataset ni salida analítica.</li>
+<li>Se detectó que el crosswalk daba una falsa sensación de comparabilidad (100% de columnas asignadas no significa variables comparables).</li>
+<li>Se definió el objetivo real: <strong>dataset público, anónimo y documentado</strong>.</li>
+<li>Se acordó salario en <strong>USD/hora con dos cotizaciones: oficial y MEP</strong>.</li>
+<li>Se decidió incluir las cinco olas con flags de calidad.</li>
+<li>Se acordó licencia <strong>CC BY 4.0</strong> para datos y <strong>MIT</strong> para código.</li>
+<li>Se definió publicación en <strong>GitHub Pages</strong> bajo la cuenta <code>Pachidragon</code>, repo <code>analisis-encuesta</code>.</li>
+<li>Se decidió hacer primero una etapa local de pruebas y recién después subir a GitHub.</li>
+</ul>
+<h2>2026-12-10 — Construcción v0.1.0</h2>
+<ul>
+<li>Se creó el ETL (<code>etl/</code>) con lectura directa de los CSV crudos.</li>
+<li>Se normalizaron perfil, trabajo, salario, clima y multiselección.</li>
+<li>Se descargaron tipos de cambio diarios y se calculó el promedio del período real de cada ola.</li>
+<li>Se generó:</li>
+<li><code>data/encuesta_wigar_wide.csv</code> (1.828 filas, 41 columnas en v0.1; 51 en v0.2),</li>
+<li><code>data/encuesta_wigar_multiselect.csv</code> (7.510 filas),</li>
+<li><code>data/diccionario.csv</code>, <code>data/schema.json</code>, <code>data/provenance.json</code>,</li>
+<li><code>qa/reporte_calidad.md</code>,</li>
+<li><code>docs/codebook.md</code>.</li>
+<li>Se agregaron tests de salario, homologaciones, esquema y privacidad.</li>
+<li>Se generó el sitio estático en <code>docs/</code>.</li>
+</ul>
+<h2>2026-12-10 — Reorganización del sitio</h2>
+<ul>
+<li>El sitio pasó de una página a dos:</li>
+<li><strong>Tablero</strong> (<code>index.html</code>): salario mediano con toggle oficial/MEP y área principal.</li>
+<li><strong>Datasets</strong> (<code>datasets.html</code>): hero, badges, botones, tarjetas, descargas, respuestas por ola, género homologado, cobertura salarial y tipos de cambio.</li>
+<li>“Antes de usar los datos” y “Cómo citar” se movieron a Datasets.</li>
+<li>El gráfico de género pasó a barras horizontales.</li>
+<li>El gráfico de área principal tiene un selector deslizable al pie del gráfico: Total / 2023 / 2024 / 2025, con 2025 por defecto.</li>
+<li>El <strong>Tablero</strong> excluye 2022a de los visores generales por n=54. <strong>Datasets</strong> lo conserva y explica el motivo.</li>
+<li>El toggle oficial/MEP es estático: dos SVG pre-renderizados y un script sin dependencias.</li>
+<li>Se agregó <code>tests/test_site.py</code>.</li>
+</ul>
+<h2>2026-12-10 — v0.2.0: variables nuevas y navegación guiada</h2>
+<ul>
+<li>Se agregaron 10 variables al dataset: liderazgo, liderazgo por género, tipo de contrato, multiempleo, conciliación, protocolo de género, comunidad, game jams, juegos publicados e ingresos por publicación.</li>
+<li>Se corrigió el bug de <code>situacion_registro_h</code> en 2024: 135 respuestas “NO, No tengo trabajo registrado” se clasificaban como registradas.</li>
+<li>El Tablero pasó a una navegación por 7 accesos: 5 temas + Síntesis + Quiero verlo todo.</li>
+<li><strong>Calidad del dato</strong> se movió a Datasets, con su propio selector 2022b-2025.</li>
+<li>Selector global sticky arriba de todo (año 2023-2025 y Oficial/MEP), con 2025 por defecto. Aplica a todos los gráficos del Tablero.</li>
+<li>Los gráficos de serie muestran todas las olas y resaltan el año elegido.</li>
+<li>Se agregó la introducción con objetivo, anonimato y enlace a la página de informes.</li>
+<li>Se aplicó la estética del informe: fondo violeta oscuro, acentos lima y magenta, tipografía Montserrat y título con &quot;Argentina&quot; resaltada.</li>
+<li>Datasets incorpora las composiciones apiladas de género y seniority.</li>
+</ul>
+<h2>2026-12-10 — v0.3.0: salarios solo con dólar oficial</h2>
+<ul>
+<li>Todos los salarios se calculan con <strong>dólar oficial</strong>.</li>
+<li>Se removieron las columnas MEP del dataset y del sitio.</li>
+<li>Se eliminó el toggle Oficial/MEP del Tablero.</li>
+<li>El dataset pasó a <strong>48 columnas</strong>.</li>
+<li><code>tipo_cambio.csv</code> ahora contiene solo oficial y EUR/USD.</li>
+</ul>
+<h2>2026-12-11 — Recursos externos y podcast</h2>
+<ul>
+<li>Se agregó la sección <strong>Más allá de los datos</strong> al final del landing del Tablero.</li>
+<li><strong>Informes sobre las encuestas</strong>: botón externo a la página de informes de WIGAR.</li>
+<li><strong>Notas del parche</strong>: sección <code>#podcast</code> con los tres episodios y la conducción de Karen Vazquez.</li>
+<li>Las miniaturas de YouTube se resuelven solas desde <code>i.ytimg.com</code> (<code>maxresdefault</code>, con <code>mqdefault</code> de respaldo), sin API key ni trabajo manual.</li>
+<li>Se agregó el enlace a la playlist completa.</li>
+</ul>
+<h2>2026-12-11 — Textos editables con tags</h2>
+<ul>
+<li>Los textos del Tablero se movieron a <code>textos.md</code>, un archivo único con bloques <code>### tNNN</code>.</li>
+<li>Cada texto arranca con <code>tag NNN ·</code> y el sitio muestra un chip con ese número para ubicarlo.</li>
+<li>Al borrar el prefijo <code>tag NNN ·</code>, el chip desaparece y el texto queda igual.</li>
+<li>Se pueden dejar instrucciones entre <code>[ ]</code> dentro del texto; se ven en el sitio hasta procesarlas.</li>
+<li>Los títulos de los gráficos también salen de <code>textos.md</code> (el tag se dibuja en la esquina del SVG).</li>
+<li>Quedan fuera: etiquetas de ejes y leyendas de los gráficos, y los menús de navegación.</li>
+</ul>
+<h2>2026-12-11 — Revisión de textos y ajustes de gráficos</h2>
+<ul>
+<li>Se aplicaron las instrucciones dejadas en <code>textos.md</code> (hipervínculos, explicación de mediana, P10/P50/P90, outliers, tildes).</li>
+<li>Se quitó la sección <strong>Síntesis</strong>, su ruta y sus textos.</li>
+<li>“Quiero verlo todo” pasó a ser el panel <strong>06</strong>, con el estilo de los temas.</li>
+<li>Salario mediano por año: el monto se muestra dentro de la barra.</li>
+<li>Salario por seniority: sin <code>n=</code> y sin la barra de “No aplica”.</li>
+<li>Se reemplazó “Salario por modalidad” por una barra horizontal apilada de modalidad por seniority.</li>
+<li>Se cambió “ola” por “año” o “edición” en los textos visibles.</li>
+<li>Se quitó la píldora “Dólar oficial”.</li>
+<li>Los textos reescritos volvieron a llevar su tag para una nueva revisión.</li>
+</ul>
+<h2>2026-12-15 — Explorador de cruces</h2>
+<ul>
+<li>Se agregó un bloque <strong>Explorador de cruces</strong> en la portada, entre las tarjetas de temas y “Más allá de los datos”.</li>
+<li>Cruza dos variables homologadas (eje Y y eje X) para el año del selector global (2023-2025), con métricas de recuento, % por fila y % por columna.</li>
+<li>El build genera <code>docs/data/explorador.json</code> (derivado del wide, sin <code>resp_id</code> ni salario puntual) con 25 variables, incluidos <strong>tramos de salario</strong> y <strong>provincia</strong> (26 al sumar <code>estado_formacion_vj_h</code>).</li>
+<li>Filtro <strong>Solo quienes trabajan en la industria</strong> activado por defecto.</li>
+<li>Las celdas con 1-4 casos se muestran igual, en gris tenue y con asterisco (decisión del usuario).</li>
+<li>Cruces sugeridos, invertir ejes, restablecer y descarga CSV.</li>
+<li>Textos nuevos en <code>textos.md</code> con tags <code>t300</code>-<code>t321</code>.</li>
+<li>Corrección: el explorador pasó a una página propia (<code>explorador.html</code>) que se abre en una pestaña nueva desde el Tablero; los datos se cargan desde <code>assets/explorador-data.js</code> para que funcione también abriendo el sitio desde el disco (sin servidor) y ya no dependa de <code>fetch</code>.</li>
+</ul>
+<h2>2026-12-15 — Explorador: ajustes y nueva variable</h2>
+<ul>
+<li>Se agregó <code>estado_formacion_vj_h</code> (estado de la formación de grado en videojuegos): 2023-2024 desde &quot;Estado de la formación específica en videojuegos&quot; y 2025 desde &quot;¿Finalizaste la carrera de grado?&quot;. El dataset pasa a <strong>49 columnas</strong> y a <code>v0.4.0</code>.</li>
+<li>El explorador ahora considera siempre solo a quienes trabajan en la industria (se quitó el filtro).</li>
+<li>Se quitaron la métrica de recuento y la descarga CSV; quedan % por fila y % por columna.</li>
+<li>Los totales muestran porcentajes: 100% en el total de cada fila/columna según la métrica y 100% en el total general.</li>
+<li>Cruces sugeridos nuevos: género × seniority, género × violencia, género × formación de grado en videojuegos, género × área principal y género × equidad salarial.</li>
+<li>Se quitaron los textos <code>t307</code>, <code>t312</code> y <code>t316</code>.</li>
+<li>Se renombró “Explorador de cruces” a <strong>“Explorador de variables”</strong> y “Cruces sugeridos” a <strong>“Combinaciones sugeridas”</strong>.</li>
+<li>Los botones de métrica ahora indican con un ícono de flecha (derecha para fila, abajo para columna) dónde están los totales.</li>
+</ul>
+<h2>2026-12-16 — Bloque 07: Caracterización Socio-Demográfica (2025)</h2>
+<ul>
+<li>Se agregó el bloque <strong>Caracterización Socio-Demográfica</strong> al Tablero (tarjeta 07), con cinco gráficos: participación por género, edad, jurisdicción de residencia, máximo nivel educativo y forma de trabajo (remoto/híbrido/presencial).</li>
+<li>Los gráficos usan la muestra de análisis 2025 de <strong>418 personas</strong>: 373 trabajando activamente en el sector y 45 con hasta seis meses desempleadas, sobre 501 respuestas totales. Muestra no probabilística y por conveniencia.</li>
+<li>Se mantiene el dataset publicado sin cambios: el filtro se aplica en <code>scripts/build_site.py</code> mediante <code>situacion_laboral</code>.</li>
+<li>Se reenumeraron las tarjetas de recursos (“Informes” 08, “Notas del parche” 09) y los textos nuevos usan tags <code>t200</code>-<code>t214</code>.</li>
+</ul>
+<h2>2026-12-16 — Bloque 08: Formación (2025)</h2>
+<ul>
+<li>Se agregó el panel <strong>Formación</strong> al Tablero (tarjeta 08) con cuatro gráficos a ancho completo: vía de aprendizaje, formación de grado en videojuegos por género (barras verticales apiladas), tipo de institución (pública, privada o mixta) y listado de instituciones con 5 o más menciones.</li>
+<li>Se agregó la variable <code>tipo_institucion_formacion_h</code> al wide (50 columnas) y <code>via_aprendizaje</code> a la tabla larga de multiselección; <code>python -m etl.run_all</code> regenera dataset, diccionario, schema, QA y provenance.</li>
+<li>Las instituciones se publican solo como agregado en <code>data/instituciones_formacion_2025.csv</code> (institución, menciones), sin <code>resp_id</code>; la institución por respuesta sigue fuera del microdatos.</li>
+<li>El panel usa la muestra 2025 de 418 personas (373 trabajando + 45 con hasta 6 meses desempleadas). Dataset y sitio pasan a <code>v0.5.0</code>; textos nuevos <code>t215</code>-<code>t227</code>.</li>
+</ul>
+<h2>2026-12-16 — v0.6.0: Condiciones de trabajo y ampliación de temas</h2>
+<ul>
+<li><strong>Clima laboral</strong> pasó a llamarse <strong>Condiciones de trabajo</strong> (<code>#condiciones</code>) y sumó pluriempleo, perfil de la empresa/institución/cliente (actividad y origen), tipo de contrato, conformidad contractual, tipo de aporte, aportes jubilatorios en torta, duración de la jornada, protocolo de género y derechos laborales (13 ítems).</li>
+<li><strong>Paridad de género</strong>: se agregaron horas extras por género, acciones de género de los últimos 12 meses por género y existencia de protocolo de género.</li>
+<li><strong>Roles</strong>: nuevo gráfico interactivo de distribución de género por área con selección de hasta 3 áreas; preseleccionadas Arte, Desarrollo y Management.</li>
+<li><strong>Caracterización Socio-Demográfica</strong>: se agregaron antigüedad en la industria y nivel de experiencia.</li>
+<li><strong>Salarios</strong>: se agregó moneda principal de cobro (2025).</li>
+<li><strong>Comunidad</strong>: se agregó el gráfico de sentidos asociados a la idea de comunidad (respuesta abierta categorizada en ejes temáticos, sin publicar el texto original) y se actualizó el título de ingresos por publicación de videojuegos independientes.</li>
+<li>Se sumaron 7 variables 2025 al wide (57 columnas) y <code>accion_genero</code> a la tabla larga; <code>python -m etl.run_all</code> regeneró dataset, diccionario, schema, QA y provenance.</li>
+</ul>
+<h2>2026-12-16 — v0.6.1: correcciones de coherencia</h2>
+<ul>
+<li>Datasets calcula los conteos desde los datos: 1.828 respuestas, 57 variables y 9.126 filas de multiselección (antes mostraba 7.510).</li>
+<li>La cobertura salarial, los outliers y la missingness se calculan sobre la base de análisis (<code>trabaja</code> o <code>trabajo_reciente</code>) y se muestran las respuestas totales.</li>
+<li>La versión vive en <code>etl/__init__.py</code> (<code>__version__</code>); se actualizaron <code>pyproject.toml</code>, <code>CITATION.cff</code> y el User-Agent de <code>fetch_fx.py</code>.</li>
+<li><code>build_site.py</code> vuelve a ser compatible con Python 3.10/3.11 y se agregó lint con <code>ruff</code> y matriz de Python en CI.</li>
+<li>Se alinearon <code>privacidad.md</code>, el grupo “Condiciones” del diccionario y los placeholders <code>{n}</code>, <code>{n_trabaja}</code>, <code>{n_reciente}</code> y <code>{total_2025}</code> en <code>textos.md</code>.</li>
+<li><code>schema.json</code>, <code>tipo_cambio.csv</code> y <code>tipo_cambio_diario.csv</code> se verifican en provenance/checksums; se publican <code>tipo_cambio_diario.csv</code> y <code>explorador.json</code> en Datasets.</li>
+<li>Se agregaron <code>tests/test_coherencia.py</code> y tests de versión, coherencia y cifras; CI verifica que <code>docs/</code> coincide con el build.</li>
+</ul>
+<h3>Refactor del sitio y accesibilidad (Fase 3)</h3>
+<ul>
+<li><code>scripts/build_site.py</code> se dividió en módulos <code>site_config</code>, <code>site_data</code>, <code>site_text</code>, <code>site_explorer</code>, <code>site_charts</code>, <code>site_topics</code>, <code>site_pages</code>, <code>site_markdown</code> y <code>site_assets</code>; <code>build_site.py</code> conserva la API pública y el punto de entrada <code>python scripts/build_site.py</code>.</li>
+<li>El refactor se validó contra la huella sha256 de <code>docs/</code> previa: 0 cambios de salida.</li>
+<li>Todas las páginas suman <code>meta description</code>, <code>link canonical</code>, Open Graph, Twitter Card, favicon SVG, skip link, <code>aria-current=&quot;page&quot;</code> en la navegación, foco visible, tablas con <code>scope=&quot;col&quot;</code>/<code>scope=&quot;row&quot;</code> y estilos <code>prefers-reduced-motion: reduce</code>.</li>
+<li>Se generan <code>robots.txt</code>, <code>sitemap.xml</code> y <code>assets/favicon.svg</code>; los tests de sitio cubren metadatos y accesibilidad.</li>
+</ul>
+<h2>Estado actual</h2>
+<ul>
+<li>v0.6.1 local, sin git.</li>
+<li>Dataset wide con 57 columnas.</li>
+<li>ETL reproducible y tests pasando.</li>
+<li>Salario limpio sobre base de análisis: 2022a 84,9%; 2022b 48,3%; 2023 43,8%; 2024 80,5%; 2025 70,8%.</li>
+<li>2022b y 2023 tienen una tasa alta de outliers salariales porque parte de las respuestas cargó el mensual en el campo por hora.</li>
+</ul>
+<h2>Pendientes antes de publicar</h2>
+<ol>
+<li>Revisar a mano 20-30 salarios de 2024/2025 contra el texto original.</li>
+<li>Revisar 2022b: confirmar si se consigue el formulario original para decodificar género, provincia, educación, seniority y moneda.</li>
+<li>Decidir si se agrega una variante &quot;salario mensual asumido&quot; para 2022b/2023.</li>
+<li>Revisar que no quede ningún dato personal en las columnas publicadas.</li>
+<li><code>git init</code>, <code>.gitignore</code>, primer commit.</li>
+<li>Crear el repo público y activar Pages.</li>
+<li>DOI en Zenodo (opcional).</li>
+</ol>
+<h2>Registro de modelos</h2>
+<p>Ver <a href="modelos.md"><code>modelos.md</code></a>.</p></section>
+  </main>
+  <footer>
+    <p>v0.6.1 · Datos CC BY 4.0 · Código MIT · <a href="https://github.com/Pachidragon/analisis-encuesta">Repositorio</a><br>Desarrollado por Paz Rozen. Se han utilizado modelos de IA para el desarrollo; podés consultar su uso <a href="modelos.html">aquí</a>.</p>
+    <p><a href="decisiones.html">Decisiones</a> · <a href="modelos.html">Modelos</a> · <a href="glosario.html">Glosario</a></p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+{
+  "name": "encuesta-wigar",
+  "title": "Encuesta a Trabajadores de la Industria de Videojuegos de Argentina (2022-2025)",
+  "version": "0.6.1",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "encuesta_wigar_wide",
+      "path": "data/encuesta_wigar_wide.csv",
+      "format": "csv",
+      "schema": "data/schema.json"
+    },
+    {
+      "name": "encuesta_wigar_multiselect",
+      "path": "data/encuesta_wigar_multiselect.csv",
+      "format": "csv"
+    },
+    {
+      "name": "diccionario",
+      "path": "data/diccionario.csv",
+      "format": "csv"
+    },
+    {
+      "name": "tipo_cambio",
+      "path": "data/tipo_cambio.csv",
+      "format": "csv"
+    },
+    {
+      "name": "tipo_cambio_diario",
+      "path": "data/tipo_cambio_diario.csv",
+      "format": "csv"
+    },
+    {
+      "name": "instituciones_formacion_2025",
+      "path": "data/instituciones_formacion_2025.csv",
+      "format": "csv"
+    },
+    {
+      "name": "explorador",
+      "path": "docs/data/explorador.json",
+      "format": "json"
+    }
+  ]
+}

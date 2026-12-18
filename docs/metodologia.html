@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Metodología · Encuesta WIGAR</title>
+  <meta name="description" content="Metodología, universo, muestras y criterios de homologación de la Encuesta WIGAR.">
+  <meta name="author" content="Encuesta WIGAR">
+  <meta name="theme-color" content="#1b0740">
+  <link rel="canonical" href="https://pachidragon.github.io/analisis-encuesta/metodologia.html">
+  <meta name="robots" content="noindex, nofollow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="Encuesta WIGAR">
+  <meta property="og:title" content="Metodología · Encuesta WIGAR">
+  <meta property="og:description" content="Metodología, universo, muestras y criterios de homologación de la Encuesta WIGAR.">
+  <meta property="og:url" content="https://pachidragon.github.io/analisis-encuesta/metodologia.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Metodología · Encuesta WIGAR">
+  <meta name="twitter:description" content="Metodología, universo, muestras y criterios de homologación de la Encuesta WIGAR.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <div class="dev-banner">🚧 Sitio en desarrollo · Versión de prueba, puede contener errores</div>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">Encuesta WIGAR</a>
+    <nav aria-label="Navegación principal"><a href="index.html">Tablero</a><a href="datasets.html">Datasets</a><a href="codebook.html">Codebook</a><a href="metodologia.html" class="active" aria-current="page">Metodología</a><a href="privacidad.html">Privacidad</a><a href="proceso.html">Proceso</a><a href="https://github.com/Pachidragon/analisis-encuesta">GitHub</a></nav>
+  </header>
+  <main id="contenido" tabindex="-1">
+    <section class="prose"><h1>Metodología</h1>
+<h2>Fuente</h2>
+<p>Cinco exportaciones de Google Forms de la Encuesta a Trabajadores de la Industria de Videojuegos de Argentina:</p>
+<table><thead><tr><th>Ola</th><th>Archivo</th><th>Respuestas</th></tr></thead><tbody>
+<tr><td>2022a</td><td>Ene-May 2022</td><td>54</td></tr>
+<tr><td>2022b</td><td>Jun-Dic 2022</td><td>434</td></tr>
+<tr><td>2023</td><td>Ene-Jun 2023</td><td>229</td></tr>
+<tr><td>2024</td><td>2024</td><td>610</td></tr>
+<tr><td>2025</td><td>2025</td><td>501</td></tr>
+</tbody></table>
+<p>Los archivos originales no se modifican. El ETL los lee con <code>utf-8-sig</code> y usa las posiciones de columna documentadas en <code>mapeo/crosswalk_completo.csv</code> y <code>etl/config.py</code>.</p>
+<h2>Flujo</h2>
+<ol>
+<li><strong>Carga</strong>: se leen los cinco CSV y se identifican por nombre de archivo.</li>
+<li><strong>Normalización</strong>: se homologan género, provincia, educación, relación de trabajo, jornada, presencialidad, área, seniority, registro, moneda, conformidad, equidad y obra social.</li>
+<li><strong>Multiselección</strong>: áreas, motivos de violencia y beneficios se pasan a tabla larga <code>(resp_id, ola, variable, opcion)</code>.</li>
+<li><strong>Salario</strong>: se calcula USD/hora con dos tipos de cambio.</li>
+<li><strong>Anonimización</strong>: se eliminan texto libre y cuasi-identificadores.</li>
+<li><strong>Salidas</strong>: wide, long, diccionario, schema, provenance y QA.</li>
+</ol>
+<h2>Salario</h2>
+<p>La pregunta de salario no es idéntica entre olas:</p>
+<table><thead><tr><th>Ola</th><th>Dato original</th><th>Unidad</th><th>Cálculo</th></tr></thead><tbody>
+<tr><td>2022a</td><td>neto mensual (o bruto si falta el neto)</td><td>ARS/mes</td><td>/ 160 h (full time) u 80 h (part time) / FX</td></tr>
+<tr><td>2022b</td><td>neto por hora</td><td>ARS/hora</td><td>/ FX</td></tr>
+<tr><td>2023</td><td>neto por hora</td><td>ARS/hora</td><td>/ FX</td></tr>
+<tr><td>2024</td><td>texto libre</td><td>moneda y período declarados</td><td>normaliza a hora / FX</td></tr>
+<tr><td>2025</td><td>texto libre + columna normalizada por el equipo</td><td>moneda y período declarados</td><td>normaliza a hora / FX; usa la columna del equipo como respaldo</td></tr>
+</tbody></table>
+<ul>
+<li>Si 2022a no declara jornada, se asumen 160 h y se marca <code>salary_hours_assumed = true</code>.</li>
+<li>Si el texto de 2024/2025 indica un período mensual o diario, se pasa a hora y se marca <code>salary_hours_assumed = true</code>.</li>
+</ul>
+<ul>
+<li><strong>Dólar oficial</strong>: promedio del período de la ola, venta, serie de BCRA publicada por <code>argentinadatos</code>. Es el único tipo de cambio usado para salarios.</li>
+<li><strong>EUR/USD</strong>: promedio del período, referencia del BCE vía Frankfurter. Solo se usa para salarios declarados en euros.</li>
+<li>El período se calcula con los timestamps reales de cada ola, no con el nombre del archivo.</li>
+<li>Los nombres de archivo refieren a la edición de la encuesta; las fechas reales de respuesta pueden caer en otro rango (por ejemplo, la edición 2023 se respondió en agosto-septiembre de 2023). Por eso se usa la fecha de respuesta.</li>
+<li>Los promedios y las fuentes están en <code>data/tipo_cambio.csv</code>; la serie diaria, en <code>data/tipo_cambio_diario.csv</code>.</li>
+</ul>
+<h3>Reglas del parser</h3>
+<ul>
+<li>Si el texto trae moneda explícita (<code>USD</code>, <code>USDT</code>, <code>U$</code>, <code>ARS</code>, <code>$</code>, <code>EUR</code>, <code>euro</code>), se usa esa.</li>
+<li>Si no trae moneda, se usa como pista la moneda principal declarada en la ola.</li>
+<li>Si tampoco hay pista, se usa la magnitud: menos de 500 se asume USD/hora; 500 o más, ARS/hora.</li>
+<li>Se aceptan formatos <code>5.227,475</code>, <code>2.200.000</code>, <code>6,25</code>, <code>6.25</code>, <code>usd10,00</code>.</li>
+<li>Montos en CAD u otras monedas sin conversión quedan como <code>moneda_no_soportada</code>.</li>
+<li>Cripto sin monto en USD queda como <code>crypto_sin_monto</code>.</li>
+</ul>
+<h3>Outliers</h3>
+<p>No se imputa ni se borra. Se marca <code>salary_flag = outlier</code> si el valor en USD/hora queda fuera de:</p>
+<ul>
+<li>2022a: 0,5 a 200</li>
+<li>2022b y 2023: 0,5 a 100</li>
+<li>2024 y 2025: 0,5 a 300</li>
+</ul>
+<p>La columna <code>salary_usd_hour_clean_oficial</code> solo contiene valores <code>ok</code>. Todos los salarios se calculan con dólar oficial.</p>
+<h2>Homologaciones</h2>
+<ul>
+<li><strong>Género</strong>: mujer cis, mujer trans, varón cis, varón trans, no binario, prefiere no decir, otro. Se conserva el valor original en <code>genero</code>.</li>
+<li><strong>Edad</strong>: bandas &lt;25, 25-29, 30-34, 35-39, 40-44, 45+.</li>
+<li><strong>Provincia</strong>: CABA, Buenos Aires, Córdoba, etc.; exterior.</li>
+<li><strong>Educación</strong>: nivel y estado por separado. 2025 usa una opción combinada terciario/universitario.</li>
+<li><strong>Tipo de institución de formación</strong> (2025): pública, privada, mixta o no aplica.</li>
+<li><strong>Vía de aprendizaje</strong> (2025, multiselección): carrera de grado en videojuegos, carrera de grado fuera de videojuegos, cursos con certificado, talleres o cursos cortos, autodidacta, experiencias colaborativas y capacitaciones en el trabajo.</li>
+<li><strong>Instituciones de formación</strong> (2025): se agregan menciones por institución en <code>data/instituciones_formacion_2025.csv</code>, sin vínculo a <code>resp_id</code>. La institución por respuesta no se publica en microdatos.</li>
+<li><strong>Condiciones de trabajo (2025)</strong>: actividad de la empresa/institución/cliente (<code>actividad_empresa_h</code>), origen (<code>nacional</code>, <code>extranjero</code>, <code>mixto</code>, <code>publico</code>), tipo de aporte (<code>monotributo</code>, <code>autonomo</code>, <code>caja_provincial</code>, <code>ninguna</code>), aportes jubilatorios (<code>si</code>/<code>no</code>), horas extras (<code>si</code>/<code>no</code>) y conformidad con la condición contractual (escala 1-5).</li>
+<li><strong>Acciones de género (2025, multiselección)</strong>: ninguna, cursos y charlas, inclusión de personajes de género diverso, protocolos y ética interna, perspectiva de género en la temática, eventos de reconocimiento y recursos para procesos de transición.</li>
+<li><strong>Sentido de comunidad (2025)</strong>: la respuesta abierta breve se categoriza en apoyo, colaboración, pertenencia, redes, aprendizaje, crítica, Ns/Nc y otro; el texto original no se publica.</li>
+<li><strong>Relación de trabajo</strong>: dependencia, freelance, mixto, pasantía, práctica, otro, no aplica.</li>
+<li><strong>Jornada</strong>: full time, part time, mixto.</li>
+<li><strong>Presencialidad</strong>: remoto, híbrido, presencial, no aplica.</li>
+<li><strong>Área</strong>: desarrollo, arte, game design, management, sonido, QA, enseñanza, marketing, RRHH, esports, streaming, letras, otro.</li>
+<li><strong>Seniority</strong>: trainee/pasante, junior, semi senior, senior, lead/principal, dirección, no aplica, otro.</li>
+<li><strong>Registro</strong>: registrado, parcial, no registrado, no sabe, no aplica.</li>
+<li><strong>Conformidad con el sueldo</strong>: escala 1-5. En 2023 se convirtieron las etiquetas.</li>
+<li><strong>Equidad salarial</strong>: sí, no, no sabe, no aplica.</li>
+<li><strong>Obra social</strong>: sí, parcial, no, no sabe, no aplica. 2025 combina obra social y prepaga.</li>
+</ul>
+<h3>Variables nuevas de v0.2</h3>
+<ul>
+<li><strong>Liderazgo</strong> (2025): no, líder/coordinador, manager/director, dirección.</li>
+<li><strong>Liderazgo por género</strong> (2023-2025): varones, mujeres, otras identidades, balanceado, no sabe, no aplica. 2022b está codificado sin etiquetas.</li>
+<li><strong>Tipo de contrato</strong> (2025): sin contrato, indeterminado, por proyecto, plazo fijo.</li>
+<li><strong>Multiempleo</strong> (2025): tiene uno o más de un trabajo.</li>
+<li><strong>Conciliación</strong> (2025): le resulta difícil o no conciliar trabajo y vida personal.</li>
+<li><strong>Protocolo de género</strong> (2023-2025): sí, no, no sabe.</li>
+<li><strong>Comunidad, game jams, juegos publicados e ingresos por publicación</strong> (2025).</li>
+</ul>
+<p>En 2024 se corrigió un bug de clasificación: las respuestas “NO, No tengo trabajo registrado” contenían la palabra “registrado” y se estaban tomando como registradas. Ahora 2024 queda 39,5% registrado, 32,1% parcial y 28,4% no registrado.</p>
+<h2>Limitaciones</h2>
+<ol>
+<li><strong>Muestra 2025</strong>: la encuesta fue respondida por 501 personas. La muestra de análisis de los bloques Caracterización Socio-Demográfica y Formación y de los nuevos gráficos 2025 de los demás temas (2026-12-16) es de 418: 373 trabajando activamente en el sector y 45 con hasta seis meses desempleadas. Es una muestra no probabilística y por conveniencia; no se usa para inferencia poblacional.</li>
+<li><strong>2022b</strong> tiene 33 encabezados vacíos y 8 preguntas codificadas sin etiqueta. No se infieren etiquetas: género, provincia, educación, seniority y moneda quedan vacíos.</li>
+<li><strong>2022b</strong> tiene 228 respuestas completas, 205 parciales y 71 vacías. Los porcentajes sobre 434 subestiman la base real.</li>
+<li><strong>2022b y 2023</strong> tienen una proporción alta de salarios fuera de rango: parte de las respuestas cargó el sueldo mensual en el campo por hora. Se marcan como <code>outlier</code>.</li>
+<li><strong>2022a</strong> tiene n=54 y no pregunta edad ni área cerrada. No se incluye en el Tablero/visores generales por la cantidad de respuestas; se conserva en Datasets como contexto, no como punto de tendencia.</li>
+<li><strong>2024 y 2025</strong> incluyen personas que no trabajan en la industria. Filtrar por <code>trabaja_industria</code> o <code>situacion_laboral</code> antes de calcular porcentajes.</li>
+<li><strong>Salario</strong>: la conversión a USD usa dólar oficial. Desde v0.3 se dejó de calcular MEP; eso puede subestimar el valor para quienes cobran en moneda extranjera.</li>
+<li><strong>Multiselección</strong>: las áreas y beneficios se detectan por texto en 2023-2024; puede haber falsos negativos en opciones escritas de forma atípica.</li>
+<li><strong>Texto libre</strong>: no se publica. Eso impide análisis cualitativos con este dataset.</li>
+</ol>
+<h2>Reproducibilidad</h2>
+<pre><code>python scripts/fetch_fx.py
+python -m etl.run_all
+python -m unittest discover -s tests -v
+python scripts/build_site.py
+python scripts/checksums.py</code></pre>
+<p><code>data/provenance.json</code> guarda los hashes SHA256 de los CSV crudos y de las salidas.</p></section>
+  </main>
+  <footer>
+    <p>v0.6.1 · Datos CC BY 4.0 · Código MIT · <a href="https://github.com/Pachidragon/analisis-encuesta">Repositorio</a><br>Desarrollado por Paz Rozen. Se han utilizado modelos de IA para el desarrollo; podés consultar su uso <a href="modelos.html">aquí</a>.</p>
+    <p><a href="decisiones.html">Decisiones</a> · <a href="modelos.html">Modelos</a> · <a href="glosario.html">Glosario</a></p>
+  </footer>
+</body>
+</html>

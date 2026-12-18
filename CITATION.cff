@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: Encuesta a Trabajadores de la Industria de Videojuegos de Argentina (2022-2025)
+message: "Si usás este dataset, citá esta referencia."
+type: dataset
+version: 0.6.1
+date-released: 2026-12-16
+license: CC-BY-4.0
+repository-code: "https://github.com/Pachidragon/analisis-encuesta"
+url: "https://pachidragon.github.io/analisis-encuesta/"
+keywords:
+  - videojuegos
+  - argentina
+  - industria
+  - trabajo
+  - salarios
+  - encuesta
+authors:
+  - name: "Encuesta WIGAR"
+    alias: Pachidragon

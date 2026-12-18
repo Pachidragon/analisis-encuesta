@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pachidragon.github.io/analisis-encuesta/sitemap.xml

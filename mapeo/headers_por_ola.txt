@@ -1,0 +1,326 @@
+##### 2022a (51 columnas)
+2022a	0	Marca temporal
+2022a	1	¿Desde dónde estás trabajando?
+2022a	2	¿Nos dirías la ciudad?
+2022a	3	Nivel de estudios alcanzado
+2022a	4	Estado
+2022a	5	Título o Carrera
+2022a	6	Universidad / Institución
+2022a	7	Modalidad de Trabajo (Contrato)
+2022a	8	La modalidad de trabajo la percibe:
+2022a	9	Salario mensual o retiro BRUTO (en Pesos Argentinos)
+2022a	10	Salario mensual o retiro NETO
+2022a	11	Cobro en dólares
+2022a	12	¿Cuál fue el último valor de dólar que tomaron?
+2022a	13	¿Qué tan conforme estas con tu sueldo?
+2022a	14	¿Recibís algún tipo de Bono?
+2022a	15	¿Tuviste Ajustes por inflación durante el 2021?
+2022a	16	¿De qué % fue el ajuste total?
+2022a	17	¿Los aumentos o ajustes los recibiste en partes o completos?
+2022a	18	Si aplica, ¿en cuantas partes?
+2022a	19	¿Cuál es el título de área que mejor describe tu tarea?
+2022a	20	Si pusiste "otro" ¿que rol es?
+2022a	21	Señority (Nivel de experiencia)
+2022a	22	Si seleccionó "Otro" en Seniority, por favor escriba el nombre del seniority de su puesto.
+2022a	23	Años de experiencia en este rol...
+2022a	24	Años en la empresa actual...
+2022a	25	Años en el rol actual (título de área)...
+2022a	26	Plataformas de videojuegos en las que trabajaste este año
+2022a	27	Nombre de la Empresa/Organización (Opcional)
+2022a	28	¿Calificaste a tu empresa en https://openqube.io y/o en https://www.glassdoor.com.ar ?
+2022a	29	Cantidad de personas en tu "empresa" de trabajo
+2022a	30	Actividad Principal
+2022a	31	¿Tiene beneficios?
+2022a	32	¿Podrías describir los mejores beneficios que tengas?
+2022a	33	¿La empresa te paga prepaga u obra social?
+2022a	34	¿Cuál es el compromiso que tiene tu empresa con la diversidad, la equidad y la inclusión?
+2022a	35	¿Con qué género te identificas?
+2022a	36	Si marco "otro", ¿cual?
+2022a	37	Orientación Sexual
+2022a	38	Si te considerás parte de la comunidad LGTBIQ ¿con cual/es comunidad/es internas te representás?
+2022a	39	Sufriste o presenciaste situaciones de violencia y/o acoso por motivo de...
+2022a	40	¿Cuál considerás los 3 temas más frecuentes que te encontrás (de maltrato/abuso o discriminación) en tu día a día?
+2022a	41	¿Tenés alguna discapacidad o condición que debería tenerse en cuenta para optimizar tu vivencia en el espacio de trabajo?
+2022a	42	Si marcó "si" por favor describa cual/es
+2022a	43	Si describió alguna condición, ¿Recibe alguna ayuda / beneficio de la empresa donde trabaja, el Estado o una organización?
+2022a	44	Si marcó "si" por favor describa cual/es
+2022a	45	¿Sentís que durante este año los prejuicios culturales/sociales sobre tu orientación, género, etnia o discapacidad pudieron obstaculizar el que consigas u avances en el trabajo?
+2022a	46	Por último, ¿quieres contarnos algo más o dejarnos un comentario? ¿Cree que falta algo importante en este cuestionario que deberíamos tener en cuenta en el futuro?
+2022a	47	Si marcaste "Otro" especifica cual/es
+2022a	48	Si pusiste "Otro" podes indicar cual a continuación...
+2022a	49	Sufriste o presenciaste situaciones de violencia y/o acoso por motivo de...
+2022a	50	¿Calificaste a tu empresa en https://www.glassdoor.com.ar ?
+
+##### 2022b (74 columnas)
+2022b	0	ID de respuesta
+2022b	1	Estado de respuesta
+2022b	2	Marca de tiempo (dd/mm/yyyy)
+2022b	3	Tiempo necesario para completar (segundos)
+2022b	4	¿Qué edad tenés?
+2022b	5	En relación a mi género me identifico como:Tu género es el modo en el que te percibes y deseas que los demás te vean. Es diferente del sexo con el que naciste y de tus preferencias sexuales. El término cis (abreviación de cisgénero) es una palabra utilizada para describir a una persona cuya identidad de género y sexo asignado al nacer coinciden.
+2022b	6	En cuanto a mi orientación sexual, me identifico cómo:
+2022b	7	Mi provincia de residencia actual es:
+2022b	8	Si deseas, podés especificar la ciudad:
+2022b	9	Estudios y Trabajo
+2022b	10	Por favor completá todos los datos de Mayo a Diciembre de 2022Esta encuesta se realizará 2 veces al año (Mayo y Diciembre) para asegurar que esté actualizada.Tomarnos el tiempo para completara nos asegurarán datos fehacientes para visibilizar las condiciones laborales a partir de métricas reales del estado de nuestra industria.
+2022b	11	Nivel de estudio máximo alcanzado hasta el momento es:(Por favor, indicá el nivel de formación más alto que hayas alcanzado en relación a la carrera desempeñada):
+2022b	12	Estado de dicho estudio:
+2022b	13	Universidad o Institución donde realizaste dicha formación:
+2022b	14	Modalidad de TrabajoFull-Time se considera a la jornada laboral completa (6 a 8hs diarias / 5 días de la semana)Part-Time se considera media jornada laboral (hasta 6hs diarias / 5 días de la semana)
+2022b	15	
+2022b	16	
+2022b	17	
+2022b	18	
+2022b	19	
+2022b	20	
+2022b	21	
+2022b	22	
+2022b	23	Forma de trabajo
+2022b	24	
+2022b	25	¿Cuál es tu sueldo neto en pesos argentinos por hora?Sueldo neto es aquel que se percibe después de las deducciones impositivas (lo que te queda en la billetera).A quienes perciban en cripto o moneda extranjera, se contempla el valor en pesos en promedio al cambio que se haya elegido.
+2022b	26	¿Cuál es tu salario bruto mensual en pesos Argentinos?Si cobrás en otra moneda por favor especificá el monto en pesos argentinos al cambio en el que lo percibas.Sueldo bruto es aquel que se percibe antes de las deducciones impositivas.
+2022b	27	¿Cuál es la principal moneda en la que percibís tu salario?Si cobras en una combinación de monedas o una modalidad especial, por favor, describí cuál.
+2022b	28	
+2022b	29	Tu salario lo percibís:
+2022b	30	
+2022b	31	¿Cuál es el o las Áreas de trabajo en las que te desempeñas actualmente?
+2022b	32	
+2022b	33	
+2022b	34	
+2022b	35	
+2022b	36	
+2022b	37	
+2022b	38	
+2022b	39	
+2022b	40	
+2022b	41	
+2022b	42	
+2022b	43	En este campo podés especificar tu puesto/rol:
+2022b	44	¿Cuál es tu "nivel" de trabajo en tu puesto actual?
+2022b	45	
+2022b	46	¿Cuántos años de experiencia tenés en el área en el que te desarrollas?(Si llevas menos de un año poné Cero)
+2022b	47	¿Cuál indicarías que es tu nivel de conformidad con tu sueldo actual?
+2022b	48	La empresa/cliente/contratista para quien trabajás ¿paga tu obra social?
+2022b	49	
+2022b	50	En caso de tener beneficios o bonos adicionales al salario, por favor contanos brevemente cuáles son:
+2022b	51	Género e Inclusión
+2022b	52	Antes de continuar, ¿sabías que existen páginas como OpenQube o Glassdoor? Ahí podes calificar las instituciones para las que trabajaste, o buscar nuevos lugares de trabajo y chequear su calificación a partir de reseñas anónimas compartidas por empleados reales, para brindar información de calidad sobre las empresas y su clima laboral.
+2022b	53	En cuestiones de igualdad de género en torno a los salarios, dirías que la empresa/cliente/contratista para quien trabajás...
+2022b	54	
+2022b	55	¿Considerás que la empresa/cliente/contratista para la que trabajas busca contratar más personas para balancear la diversidad e inclusión en el equipo?
+2022b	56	¿Tenés alguna discapacidad o condición que debería tenerse en cuenta para optimizar tu desarrollo en el espacio de trabajo?
+2022b	57	Si respondiste SI a la pregunta anterior, ¿tu empresa/cliente/contratista cuenta con facilidades de accesibilidad para tu discapacidad?
+2022b	58	Los puestos liderazgo en tu empresa/cliente/contratista estan a cargo de:
+2022b	59	
+2022b	60	Sobre experiencias personales dentro del ámbito laboral
+2022b	61	¿Sufriste o presenciaste situaciones de violencia y/o acoso en tu ámbito laboral?(podés marcar varias opciones)
+2022b	62	
+2022b	63	
+2022b	64	
+2022b	65	
+2022b	66	
+2022b	67	
+2022b	68	
+2022b	69	En caso de haber respondido que si a haber sufrido o presenciado situaciones de acoso o violencia, describi brevemente si la empresa tomó alguna medida al respecto y cual fue
+2022b	70	¿Cuál es el compromiso que considerás tiene tu empresa con la diversidad, la equidad y la inclusión?Del 1 (una) estrella siendo "nada" a 5 (cinco) estrellas siendo "Mucho" Nivel de Compromiso
+2022b	71	¿Que tan seguido considerás que tu trabajo es debidamente reconocido en los créditos de los proyectos en los que participás?
+2022b	72	¡Gracias por participar de esta encuesta!
+2022b	73	¡Gracias por participar! Tu respuesta ayuda a que logremos tener datos más claros sobre la industria.A continuacion podés dejarnos cualquier sugerencia o comentario que consideres se nos haya escapado o pueda mejorar la encuesta en futuras ediciones:
+
+##### 2023 (48 columnas)
+2023	0	Marca temporal
+2023	1	A. ¿Qué edad tenés?
+2023	2	B. En relación a mi género me identifico como:
+2023	3	C. ¿Qué pronombres utilizas más frecuentemente?
+2023	4	D. En cuanto a mi orientación sexual me identifico como:
+2023	5	E. Mi provincia de residencia actual es:
+2023	6	F. Si deseás podés especificar la ciudad:
+2023	7	G. Maximo nivel educativo alcanzado (completo/incompleto)
+2023	8	H. ¿Estás actualmente cursando ese nivel educativo?
+2023	9	I. ¿Esta formación fue específica para el desarrollo de videojuegos?
+2023	10	J. ¿Qué tipo de formación tuviste EXCLUSIVAMENTE en relación al desarrollo de videojuegos?
+2023	11	K. Esta/s institución/es de formación en videojuegos fue/fueron…
+2023	12	L. Institución/es donde realizaste dicha formación (relacionada al área de videojuegos):
+2023	13	M. Estado de la formación específica en videojuegos
+2023	14	N. Modalidad de Trabajo (marcar todas las que apliquen)
+2023	15	O. Forma de trabajo (considerando tu modalidad principal)
+2023	16	P. ¿Cuál es tu sueldo neto en pesos argentinos por hora?
+2023	17	Q. ¿Cuál es la principal moneda en la que percibís tu salario?
+2023	18	R. Tu salario ¿lo percibís con deducción impositiva? (te descuentan impuestos, obra social, jubilación, etc. Incluso si sos monotributista o autónomo)
+2023	19	S. ¿Cuál es el área de trabajo PRINCIPAL en la que te desempeñas actualmente? (una sola opción, la tarea principal)
+2023	20	T. ¿Cuáles son TODAS las Áreas de trabajo en las que te desempeñas actualmente? (respuesta múltiple, seleccioná todas las áreas en las que trabajás)
+2023	21	U. ¿Cuál es tu "nivel" de trabajo en tu puesto actual?
+2023	22	V. ¿Cuántos años de experiencia tenés en el área en el que te desarrollas? (en números)
+2023	23	W. ¿Cuál dirías que es tu nivel de conformidad con tu condición de contratación actual?
+2023	24	X. ¿Cuál dirías que es tu nivel de conformidad con tu sueldo actual?
+2023	25	Y. ¿Qué tan seguido considerás que tu trabajo es debidamente reconocido en los créditos de los proyectos en los que participás?
+2023	26	Z. La empresa/cliente/contratista para quién trabajás ¿paga tu obra social?
+2023	27	AA. La empresa/cliente/contratista para quién trabajás ¿respeta las licencias por días de estudio y/o examen?
+2023	28	AB. En el último año hubo un aumento sostenido de desvinculaciones en empresas relacionadas al sector videojuegos (#layoffs). ¿Tu situación laboral se vió afectada por esto en los últimos 6 meses?
+2023	29	AC. En el caso que tu situación laboral se haya visto afectada, por favor contanos tu experiencia y el comportamiento de tu empleador:
+2023	30	AD. ¿contás o contaste, en los últimos 6 meses, con alguno/s de los siguientes beneficios por parte de tu empresa/cliente/contratista? 
+Marcar todas las que correspondan
+2023	31	AE. ¿Tenes personas a tu cargo? 
+Hijes, personas mayores, etc…
+2023	32	AF. Tu empresa o empleadores ¿contemplan licencia por enfermedad de las personas a cargo tuyo?
+2023	33	AG. Tu empresa o empleadores ¿respetan las licencias por adopción y nacimiento?
+2023	34	AH. ¿Recibís asignaciones familiares por las personas que tenés a tu cargo?
+2023	35	AI. Tu empresa o empleadores ¿cuenta con guardería o compensación afin?
+2023	36	AJ. Por priorizar o hacerte cargo de las tareas de cuidado ¿tuviste que rechazar oportunidades laborales o reducir tu carga laboral?
+2023	37	AK. ¿Alguna recomendación o punto que quieras destacar?
+2023	38	AL. En cuestiones de igualdad de género en torno a los salarios, dirías que la empresa/cliente/contratista para quién trabajás…
+2023	39	AM. ¿Considerás que la empresa/cliente/contratista para la que trabajás tiene en cuenta la diversidad e inclusión de género en el equipo de trabajo a la hora de contratar más personas?
+2023	40	AN. Los puestos liderazgo en tu empresa/cliente/contratista están a cargo, en su mayoría (50% o más) de:
+2023	41	AÑ. ¿Sufriste o presenciaste situaciones de violencia laboral (agresión física, acoso sexual, acoso psicológico)? Podés marcar varias opciones
+2023	42	AO. En caso de haber sufrido o presenciado situaciones de violencia laboral, ¿la empresa tomó alguna medida?
+2023	43	AP. En caso de haber respondido que la empresa sí tomó alguna medida al respecto, podés describirnos brevemente cual fue:
+2023	44	AQ. ¿Tu empresa/cliente/contratista tiene protocolo de género?
+2023	45	AR. Si respondiste que si, por favor describí brevemente en qué consiste y tu percepción sobre el mismo:
+2023	46	AS. ¿Considerás que la empresa/cliente/contratista para la que trabajás tiene en cuenta la diversidad e inclusión de género en el equipo de trabajo a la hora de contratar más personas?
+2023	47	A continuación podés dejarnos cualquier sugerencia o comentario que consideres que deberíamos tener en cuenta para mejorar la encuesta en futuras ediciones
+
+##### 2024 (52 columnas)
+2024	0	Marca temporal
+2024	1	A. ¿Qué edad tenés?
+2024	2	B. En relación a mi género me identifico como:
+2024	3	C. ¿Qué pronombres utilizas más frecuentemente?
+2024	4	D. En cuanto a mi orientación sexual me identifico como:
+2024	5	E. Mi provincia de residencia actual es:
+2024	6	F. Si deseás podés especificar la ciudad:
+2024	7	G. ¿Cuál es tu máximo nivel educativo alcanzado?
+2024	8	H. ¿Cuál es el estado de tu máximo nivel educativo alcanzado?
+2024	9	I. ¿Esta formación estuvo orientada especificamente a videojuegos?
+2024	10	J. ¿Qué tipo de formación tuviste EXCLUSIVAMENTE orientada a videojuegos?
+2024	11	K. Esta/s institución/es de formación en videojuegos fue/fueron…
+2024	12	L. Institución/es donde realizaste dicha formación (relacionada al área de videojuegos):
+2024	13	M. Estado de la formación específica en videojuegos
+2024	14	N. ¿Actualmente estás trabajando en la industria?
+2024	15	Ñ. Modalidad de Trabajo
+2024	16	O. Indicá cuál de todas es tu modalidad principal de trabajo
+2024	17	P. Forma de trabajo
+2024	18	Q. ¿Cuál es la principal moneda en la que percibís tu salario?
+2024	19	R. ¿Cuál es tu sueldo neto por hora? Indicá moneda/s y monto por hora.
+2024	20	S. ¿Tu trabajo se encuentra registrado?
+2024	21	T. ¿Cuáles son TODAS las Áreas de trabajo en las que te desempeñas actualmente?
+2024	22	U. ¿Cuál es el área de trabajo PRINCIPAL en la que te desempeñas actualmente?
+2024	23	V. ¿Cuál es tu nivel de experiencia laboral en tu puesto principal?
+2024	24	W. ¿Cuántos años de experiencia tenés en el área en el que te desarrollas? (en números)
+2024	25	X. ¿Cuántos años de antigüedad total tenés en la industria de videojuegos, sin importar el rol o nivel de experiencia desempeñado?
+2024	26	Y. La IECC ¿paga tu obra social o prepaga?
+2024	27	Z.  La IECC ¿respeta las licencias por días de estudio y/o examen?
+2024	28	AA. ¿Tenés vacaciones pagas?
+2024	29	AB. La IECC ¿contempla licencias por motivos personales?
+2024	30	AC. ¿Contás o contaste con alguno de los siguientes beneficios por parte de tu IECC?
+2024	31	AD. ¿Cuál dirías que es tu nivel de conformidad con tu condición de contratación actual?
+2024	32	AE. ¿Cuál dirías que es tu nivel de conformidad con tu sueldo actual?
+2024	33	AF. ¿Qué tan seguido considerás que tu trabajo es debidamente reconocido en los créditos de los proyectos en los que participás?
+2024	34	AG. En el último año hubo un aumento sostenido de desvinculaciones en empresas relacionadas al sector videojuegos (#layoffs). ¿Tu situación contractual se vió afectada por esto durante el 2024?
+2024	35	AH. En el caso que tu situación contractual se haya visto afectada, por favor contanos tu experiencia y el comportamiento de tu empleador:
+2024	36	AI.  ¿Tenes personas a tu cargo?
+2024	37	AJ. La IECC ¿contempla licencia por enfermedad de las personas a cargo tuyo?
+2024	38	AK. La IECC ¿respeta las licencias por adopción y nacimiento?
+2024	39	AL. ¿Recibís asignaciones familiares por las personas que tenés a tu cargo?
+2024	40	AM. La IECC ¿cuenta con guardería o compensación afín?
+2024	41	AN.  Por priorizar o hacerte cargo de las tareas de cuidado ¿tuviste que rechazar oportunidades laborales o reducir tu carga laboral?
+2024	42	AÑ. Respecto a cuestiones de igualdad de género en torno a los salarios, dirías que la IECC:
+2024	43	AO. ¿Considerás que la IECC tiene en cuenta la diversidad e inclusión de género en el equipo de trabajo a la hora de contratar más personas?
+2024	44	AP. Los puestos de liderazgo de la IECC están, en su mayoría (50% o más), a cargo de:
+2024	45	AQ. En tu experiencia trabajando en videojuegos, ¿sufriste o presenciaste situaciones de violencia laboral (agresión física, acoso sexual, acoso psicológico)?
+2024	46	AR. En caso de haber sufrido o presenciado situaciones de violencia laboral, ¿La IECC para la cual trabajas o trabajaste tomó alguna medida?
+2024	47	AS. Si respondiste que sí, favor describí brevemente cuál fue:
+2024	48	AT. ¿La IECC tiene protocolo de género?
+2024	49	AU. Si respondiste que sí, por favor describí brevemente en qué consiste y tu percepción sobre el mismo:
+2024	50	AV. ¿Considerás que hay un compromiso explícito en la IECC para con la diversidad y la inclusión de género?
+2024	51	A continuación podés dejarnos cualquier sugerencia o comentario que consideres que deberíamos tener en cuenta para mejorar la encuesta en futuras ediciones
+
+##### 2025 (88 columnas)
+2025	0	Marca temporal
+2025	1	¿Actualmente estás trabajando en la industria?
+2025	2	2. ¿Qué edad tenés?
+2025	3	3. En relación a tu género te identiﬁcas como:
+2025	4	4. ¿En qué provincia / jurisdicción vivís actualmente?
+2025	5	5. Especiﬁcar localidad:
+2025	6	6. ¿En qué país naciste?
+2025	7	7. ¿Tenés personas a tu cargo?
+2025	8	8. ¿Cuál es tu máximo nivel educativo alcanzado?
+2025	9	9. ¿Cómo te formaste para trabajar en la industria de videojuegos?
+2025	10	10. ¿Finalizaste la carrera de grado?
+2025	11	11. La institución donde te formaste es/son...
+2025	12	12. En tu trayectoria formativa en VJ, ¿cursaste en alguna/s de las siguientes Instituciones?
+2025	13	13. ¿Cuántos trabajos tenés actualmente?
+2025	14	14. ¿Cuántos vinculados a videojuegos?
+2025	15	15. Ese trabajo lo haces...
+2025	16	16. ¿Cuál es la actividad de la empresa para la que trabajás exactamente? (¿A qué se dedica?)
+2025	17	17. ¿De qué origen es la empresa/institución/negocio o cliente principal para el que trabajás?
+2025	18	18. Aproximadamente, ¿cuántas personas incluyéndote a vos trabajan en dicha empresa/institución/negocio?
+2025	19	19. ¿Qué forma jurídica tiene la empresa/institución/negocio para la que trabajas?
+2025	20	20. ¿Cuáles son TODAS las Áreas de trabajo en las que te desempeñas actualmente?
+2025	21	21. ¿Cuál es el área de trabajo PRINCIPAL en la que te desempeñas actualmente?
+2025	22	22. ¿Cuál es tu nivel de experiencia laboral en tu puesto principal?
+2025	23	23. Tu puesto actual ¿implica responsabilidades de liderazgo o dirección sobre un equipo o área?
+2025	24	24. ¿Cuántos años de experiencia tenés en el área en el que te desarrollas?
+2025	25	25. ¿Cuántos años de antigüedad total tenés en la industria de videojuegos, sin importar el rol o nivel de experiencia desempeñado?
+2025	26	26. Tu trabajo actual lo realizas de manera...
+2025	27	27. Tu trabajo actual es
+2025	28	28. Habitualmente, ¿realizás horas extras?
+2025	29	29. ¿Qué  tipo de contrato firmaste por tu trabajo principal vinculado a videojuegos?
+2025	30	30. Por ese trabajo principal vinculado a videojuegos, ¿realizas o te realizan aportes jubilatorios?
+2025	31	31. Por ese trabajo pagás...
+2025	32	32. Por ese trabajo, tenés... [Aguinaldo]
+2025	33	32. Por ese trabajo, tenés... [Obra social]
+2025	34	32. Por ese trabajo, tenés... [Aseguradora de Riesgos del Trabajo (ART)]
+2025	35	32. Por ese trabajo, tenés... [Vacaciones pagas]
+2025	36	32. Por ese trabajo, tenés... [Horas extras pagas]
+2025	37	32. Por ese trabajo, tenés... [Feriados o días de descanso]
+2025	38	32. Por ese trabajo, tenés... [Días pagos por enfermedad]
+2025	39	32. Por ese trabajo, tenés... [Licencia paga por maternidad /paternidad]
+2025	40	32. Por ese trabajo, tenés... [Días pagos por estudio]
+2025	41	32. Por ese trabajo, tenés... [Licencias por enfermedad de personas a cargo]
+2025	42	32. Por ese trabajo, tenés... [Licencia por adopción]
+2025	43	32. Por ese trabajo, tenés... [Asignaciones familiares]
+2025	44	32. Por ese trabajo, tenés... [Guardería / compensación afín]
+2025	45	33. Por ese trabajo ¿contás con alguno de los siguientes beneﬁcios?  [Capacitaciones pagas o boniﬁcadas]
+2025	46	33. Por ese trabajo ¿contás con alguno de los siguientes beneﬁcios?  [Bonos adicionales al salario]
+2025	47	33. Por ese trabajo ¿contás con alguno de los siguientes beneﬁcios?  [Descuentos en servicios (gimnasio, supermercado, apps, etc)]
+2025	48	33. Por ese trabajo ¿contás con alguno de los siguientes beneﬁcios?  [Día de cumpleaños libre]
+2025	49	33. Por ese trabajo ¿contás con alguno de los siguientes beneﬁcios?  [Cobertura o boniﬁcación por Internet]
+2025	50	33. Por ese trabajo ¿contás con alguno de los siguientes beneﬁcios?  [Cobertura o boniﬁcacion en insumos de trabajo (silla, computadora, etc)]
+2025	51	33. Por ese trabajo ¿contás con alguno de los siguientes beneﬁcios?  [Cobertura o boniﬁcación de licencias de software]
+2025	52	33. Por ese trabajo ¿contás con alguno de los siguientes beneﬁcios?  [Prepaga]
+2025	53	34. ¿Hay algún otro beneficio o bonificación que recibas por tu trabajo principal en la industria de videojuegos que no hayamos mencionado?
+2025	54	35. ¿Cuál dirías que es tu nivel de conformidad con tu condición de contratación actual?
+2025	55	36. ¿Percibís algún subsidio o beca para el desarrollo de videojuegos?
+2025	56	37. Respecto a los salarios, ¿dirías que la empresa/institución/negocio respeta la equidad (igual tarea, igual salario)?
+2025	57	38. ¿En qué moneda/s cobras por tu trabajo?
+2025	58	Respuestas originales
+2025	59	39. ¿Cuál es tu sueldo en mano por hora o valor por hora de trabajo?
+Indicá moneda/s y monto por hora.
+2025	60	Normalizada columna por hora USD x HORA
+2025	61	40. ¿Cuál dirías que es tu nivel de conformidad con tu sueldo actual?
+2025	62	41. Por priorizar o hacerte cargo de las tareas de cuidado ¿tuviste que rechazar oportunidades laborales o reducir tu carga laboral?
+2025	63	42. ¿Qué tan seguido considerás que tu trabajo es debidamente reconocido en  los créditos de los proyectos en los que participás?
+2025	64	43. ¿Te resulta difícil conciliar tus responsabilidades laborales con tu vida personal y familiar?
+2025	65	44. ¿Es tu jefe directo una mujer o un varón?
+2025	66	45. Los puestos de liderazgo de la empresa/institución/negocio están, en su mayoría a cargo de:
+2025	67	46. En tu lugar de trabajo, quienes tienen el mismo cargo/puesto que vos son:
+2025	68	47. Crees que tu identidad de género influye:
+2025	69	48. En tu experiencia trabajando en videojuegos, ¿sufriste o presenciaste situaciones de violencia laboral (agresión física, acoso sexual, acoso psicológico)?
+2025	70	En tu puesto de trabajo actual, en el último año, ¿sufriste o presenciaste ... [situaciones de agresión de tus jefes/ empleador/es?]
+2025	71	En tu puesto de trabajo actual, en el último año, ¿sufriste o presenciaste ... [situaciones de agresión de los/as clientes?]
+2025	72	En tu puesto de trabajo actual, en el último año, ¿sufriste o presenciaste ... [situaciones de agresión de tus compañeros/as?]
+2025	73	En tu puesto de trabajo actual, en el último año, ¿sufriste o presenciaste ... [situaciones de discriminación por discapacidad?]
+2025	74	En tu puesto de trabajo actual, en el último año, ¿sufriste o presenciaste ... [amenazas de despido y/o interrupción del trabajo?]
+2025	75	En tu puesto de trabajo actual, en el último año, ¿sufriste o presenciaste ... [situaciones de acoso sexual?]
+2025	76	En tu puesto de trabajo actual, en el último año, ¿sufriste o presenciaste ... [situaciones de acoso moral, hostigamiento y/o maltrato psicológico?]
+2025	77	50. En caso de haber sufrido o presenciado situaciones de violencia laboral,        
+¿La empresa/institución/negocio para la cual trabajas o trabajaste tomó alguna medida?
+2025	78	51. ¿La empresa/institución/negocio en la que trabajas tiene protocolo de género?
+2025	79	52. Se realizaron en la empresa en la que trabajas alguna de las siguientes acciones en los últimos 12 meses:
+2025	80	53. ¿Formás parte de alguna comunidad dentro de la industria?
+2025	81	54. ¿De cuál comunidad formás parte?
+2025	82	55. En una palabra, ¿qué asocias a la idea de “comunidad” en la industria?
+2025	83	56. Durante 2025, ¿participaste en alguna game jam?
+2025	84	57. ¿Participaste en el desarrollo de videojuegos publicados?
+2025	85	58. ¿Obtuviste algún tipo de ingreso o ganancia económica relacionada con la publicación de videojuegos  independientes?
+2025	86	A continuación podés dejarnos cualquier sugerencia o comentario que consideres que deberíamos tener en cuenta para mejorar la encuesta en futuras ediciones
+2025	87	Puntuación

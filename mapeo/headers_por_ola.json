@@ -1,0 +1,1264 @@
+{
+ "2022a": [
+  {
+   "i": 0,
+   "col": "Marca temporal"
+  },
+  {
+   "i": 1,
+   "col": "¿Desde dónde estás trabajando?"
+  },
+  {
+   "i": 2,
+   "col": "¿Nos dirías la ciudad?"
+  },
+  {
+   "i": 3,
+   "col": "Nivel de estudios alcanzado"
+  },
+  {
+   "i": 4,
+   "col": "Estado"
+  },
+  {
+   "i": 5,
+   "col": "Título o Carrera"
+  },
+  {
+   "i": 6,
+   "col": "Universidad / Institución"
+  },
+  {
+   "i": 7,
+   "col": "Modalidad de Trabajo (Contrato)"
+  },
+  {
+   "i": 8,
+   "col": "La modalidad de trabajo la percibe:"
+  },
+  {
+   "i": 9,
+   "col": "Salario mensual o retiro BRUTO (en Pesos Argentinos)"
+  },
+  {
+   "i": 10,
+   "col": "Salario mensual o retiro NETO"
+  },
+  {
+   "i": 11,
+   "col": "Cobro en dólares"
+  },
+  {
+   "i": 12,
+   "col": "¿Cuál fue el último valor de dólar que tomaron?"
+  },
+  {
+   "i": 13,
+   "col": "¿Qué tan conforme estas con tu sueldo?"
+  },
+  {
+   "i": 14,
+   "col": "¿Recibís algún tipo de Bono?"
+  },
+  {
+   "i": 15,
+   "col": "¿Tuviste Ajustes por inflación durante el 2021?"
+  },
+  {
+   "i": 16,
+   "col": "¿De qué % fue el ajuste total?"
+  },
+  {
+   "i": 17,
+   "col": "¿Los aumentos o ajustes los recibiste en partes o completos?"
+  },
+  {
+   "i": 18,
+   "col": "Si aplica, ¿en cuantas partes?"
+  },
+  {
+   "i": 19,
+   "col": "¿Cuál es el título de área que mejor describe tu tarea?"
+  },
+  {
+   "i": 20,
+   "col": "Si pusiste \"otro\" ¿que rol es?"
+  },
+  {
+   "i": 21,
+   "col": "Señority (Nivel de experiencia)"
+  },
+  {
+   "i": 22,
+   "col": "Si seleccionó \"Otro\" en Seniority, por favor escriba el nombre del seniority de su puesto."
+  },
+  {
+   "i": 23,
+   "col": "Años de experiencia en este rol..."
+  },
+  {
+   "i": 24,
+   "col": "Años en la empresa actual..."
+  },
+  {
+   "i": 25,
+   "col": "Años en el rol actual (título de área)..."
+  },
+  {
+   "i": 26,
+   "col": "Plataformas de videojuegos en las que trabajaste este año"
+  },
+  {
+   "i": 27,
+   "col": "Nombre de la Empresa/Organización (Opcional)"
+  },
+  {
+   "i": 28,
+   "col": "¿Calificaste a tu empresa en https://openqube.io y/o en https://www.glassdoor.com.ar ?"
+  },
+  {
+   "i": 29,
+   "col": "Cantidad de personas en tu \"empresa\" de trabajo"
+  },
+  {
+   "i": 30,
+   "col": "Actividad Principal"
+  },
+  {
+   "i": 31,
+   "col": "¿Tiene beneficios?"
+  },
+  {
+   "i": 32,
+   "col": "¿Podrías describir los mejores beneficios que tengas?"
+  },
+  {
+   "i": 33,
+   "col": "¿La empresa te paga prepaga u obra social?"
+  },
+  {
+   "i": 34,
+   "col": "¿Cuál es el compromiso que tiene tu empresa con la diversidad, la equidad y la inclusión?"
+  },
+  {
+   "i": 35,
+   "col": "¿Con qué género te identificas?"
+  },
+  {
+   "i": 36,
+   "col": "Si marco \"otro\", ¿cual?"
+  },
+  {
+   "i": 37,
+   "col": "Orientación Sexual"
+  },
+  {
+   "i": 38,
+   "col": "Si te considerás parte de la comunidad LGTBIQ ¿con cual/es comunidad/es internas te representás?"
+  },
+  {
+   "i": 39,
+   "col": "Sufriste o presenciaste situaciones de violencia y/o acoso por motivo de..."
+  },
+  {
+   "i": 40,
+   "col": "¿Cuál considerás los 3 temas más frecuentes que te encontrás (de maltrato/abuso o discriminación) en tu día a día?"
+  },
+  {
+   "i": 41,
+   "col": "¿Tenés alguna discapacidad o condición que debería tenerse en cuenta para optimizar tu vivencia en el espacio de trabajo?"
+  },
+  {
+   "i": 42,
+   "col": "Si marcó \"si\" por favor describa cual/es"
+  },
+  {
+   "i": 43,
+   "col": "Si describió alguna condición, ¿Recibe alguna ayuda / beneficio de la empresa donde trabaja, el Estado o una organización?"
+  },
+  {
+   "i": 44,
+   "col": "Si marcó \"si\" por favor describa cual/es"
+  },
+  {
+   "i": 45,
+   "col": "¿Sentís que durante este año los prejuicios culturales/sociales sobre tu orientación, género, etnia o discapacidad pudieron obstaculizar el que consigas u avances en el trabajo?"
+  },
+  {
+   "i": 46,
+   "col": "Por último, ¿quieres contarnos algo más o dejarnos un comentario? ¿Cree que falta algo importante en este cuestionario que deberíamos tener en cuenta en el futuro?"
+  },
+  {
+   "i": 47,
+   "col": "Si marcaste \"Otro\" especifica cual/es"
+  },
+  {
+   "i": 48,
+   "col": "Si pusiste \"Otro\" podes indicar cual a continuación..."
+  },
+  {
+   "i": 49,
+   "col": "Sufriste o presenciaste situaciones de violencia y/o acoso por motivo de..."
+  },
+  {
+   "i": 50,
+   "col": "¿Calificaste a tu empresa en https://www.glassdoor.com.ar ?"
+  }
+ ],
+ "2022b": [
+  {
+   "i": 0,
+   "col": "ID de respuesta"
+  },
+  {
+   "i": 1,
+   "col": "Estado de respuesta"
+  },
+  {
+   "i": 2,
+   "col": "Marca de tiempo (dd/mm/yyyy)"
+  },
+  {
+   "i": 3,
+   "col": "Tiempo necesario para completar (segundos)"
+  },
+  {
+   "i": 4,
+   "col": "¿Qué edad tenés?"
+  },
+  {
+   "i": 5,
+   "col": "En relación a mi género me identifico como:Tu género es el modo en el que te percibes y deseas que los demás te vean. Es diferente del sexo con el que naciste y de tus preferencias sexuales. El término cis (abreviación de cisgénero) es una palabra utilizada para describir a una persona cuya identidad de género y sexo asignado al nacer coinciden."
+  },
+  {
+   "i": 6,
+   "col": "En cuanto a mi orientación sexual, me identifico cómo:"
+  },
+  {
+   "i": 7,
+   "col": "Mi provincia de residencia actual es:"
+  },
+  {
+   "i": 8,
+   "col": "Si deseas, podés especificar la ciudad:"
+  },
+  {
+   "i": 9,
+   "col": "Estudios y Trabajo"
+  },
+  {
+   "i": 10,
+   "col": "Por favor completá todos los datos de Mayo a Diciembre de 2022Esta encuesta se realizará 2 veces al año (Mayo y Diciembre) para asegurar que esté actualizada.Tomarnos el tiempo para completara nos asegurarán datos fehacientes para visibilizar las condiciones laborales a partir de métricas reales del estado de nuestra industria."
+  },
+  {
+   "i": 11,
+   "col": "Nivel de estudio máximo alcanzado hasta el momento es:(Por favor, indicá el nivel de formación más alto que hayas alcanzado en relación a la carrera desempeñada):"
+  },
+  {
+   "i": 12,
+   "col": "Estado de dicho estudio:"
+  },
+  {
+   "i": 13,
+   "col": "Universidad o Institución donde realizaste dicha formación:"
+  },
+  {
+   "i": 14,
+   "col": "Modalidad de TrabajoFull-Time se considera a la jornada laboral completa (6 a 8hs diarias / 5 días de la semana)Part-Time se considera media jornada laboral (hasta 6hs diarias / 5 días de la semana)"
+  },
+  {
+   "i": 15,
+   "col": ""
+  },
+  {
+   "i": 16,
+   "col": ""
+  },
+  {
+   "i": 17,
+   "col": ""
+  },
+  {
+   "i": 18,
+   "col": ""
+  },
+  {
+   "i": 19,
+   "col": ""
+  },
+  {
+   "i": 20,
+   "col": ""
+  },
+  {
+   "i": 21,
+   "col": ""
+  },
+  {
+   "i": 22,
+   "col": ""
+  },
+  {
+   "i": 23,
+   "col": "Forma de trabajo"
+  },
+  {
+   "i": 24,
+   "col": ""
+  },
+  {
+   "i": 25,
+   "col": "¿Cuál es tu sueldo neto en pesos argentinos por hora?Sueldo neto es aquel que se percibe después de las deducciones impositivas (lo que te queda en la billetera).A quienes perciban en cripto o moneda extranjera, se contempla el valor en pesos en promedio al cambio que se haya elegido."
+  },
+  {
+   "i": 26,
+   "col": "¿Cuál es tu salario bruto mensual en pesos Argentinos?Si cobrás en otra moneda por favor especificá el monto en pesos argentinos al cambio en el que lo percibas.Sueldo bruto es aquel que se percibe antes de las deducciones impositivas."
+  },
+  {
+   "i": 27,
+   "col": "¿Cuál es la principal moneda en la que percibís tu salario?Si cobras en una combinación de monedas o una modalidad especial, por favor, describí cuál."
+  },
+  {
+   "i": 28,
+   "col": ""
+  },
+  {
+   "i": 29,
+   "col": "Tu salario lo percibís:"
+  },
+  {
+   "i": 30,
+   "col": ""
+  },
+  {
+   "i": 31,
+   "col": "¿Cuál es el o las Áreas de trabajo en las que te desempeñas actualmente?"
+  },
+  {
+   "i": 32,
+   "col": ""
+  },
+  {
+   "i": 33,
+   "col": ""
+  },
+  {
+   "i": 34,
+   "col": ""
+  },
+  {
+   "i": 35,
+   "col": ""
+  },
+  {
+   "i": 36,
+   "col": ""
+  },
+  {
+   "i": 37,
+   "col": ""
+  },
+  {
+   "i": 38,
+   "col": ""
+  },
+  {
+   "i": 39,
+   "col": ""
+  },
+  {
+   "i": 40,
+   "col": ""
+  },
+  {
+   "i": 41,
+   "col": ""
+  },
+  {
+   "i": 42,
+   "col": ""
+  },
+  {
+   "i": 43,
+   "col": "En este campo podés especificar tu puesto/rol:"
+  },
+  {
+   "i": 44,
+   "col": "¿Cuál es tu \"nivel\" de trabajo en tu puesto actual?"
+  },
+  {
+   "i": 45,
+   "col": ""
+  },
+  {
+   "i": 46,
+   "col": "¿Cuántos años de experiencia tenés en el área en el que te desarrollas?(Si llevas menos de un año poné Cero)"
+  },
+  {
+   "i": 47,
+   "col": "¿Cuál indicarías que es tu nivel de conformidad con tu sueldo actual?"
+  },
+  {
+   "i": 48,
+   "col": "La empresa/cliente/contratista para quien trabajás ¿paga tu obra social?"
+  },
+  {
+   "i": 49,
+   "col": ""
+  },
+  {
+   "i": 50,
+   "col": "En caso de tener beneficios o bonos adicionales al salario, por favor contanos brevemente cuáles son:"
+  },
+  {
+   "i": 51,
+   "col": "Género e Inclusión"
+  },
+  {
+   "i": 52,
+   "col": "Antes de continuar, ¿sabías que existen páginas como OpenQube o Glassdoor? Ahí podes calificar las instituciones para las que trabajaste, o buscar nuevos lugares de trabajo y chequear su calificación a partir de reseñas anónimas compartidas por empleados reales, para brindar información de calidad sobre las empresas y su clima laboral."
+  },
+  {
+   "i": 53,
+   "col": "En cuestiones de igualdad de género en torno a los salarios, dirías que la empresa/cliente/contratista para quien trabajás..."
+  },
+  {
+   "i": 54,
+   "col": ""
+  },
+  {
+   "i": 55,
+   "col": "¿Considerás que la empresa/cliente/contratista para la que trabajas busca contratar más personas para balancear la diversidad e inclusión en el equipo?"
+  },
+  {
+   "i": 56,
+   "col": "¿Tenés alguna discapacidad o condición que debería tenerse en cuenta para optimizar tu desarrollo en el espacio de trabajo?"
+  },
+  {
+   "i": 57,
+   "col": "Si respondiste SI a la pregunta anterior, ¿tu empresa/cliente/contratista cuenta con facilidades de accesibilidad para tu discapacidad?"
+  },
+  {
+   "i": 58,
+   "col": "Los puestos liderazgo en tu empresa/cliente/contratista estan a cargo de:"
+  },
+  {
+   "i": 59,
+   "col": ""
+  },
+  {
+   "i": 60,
+   "col": "Sobre experiencias personales dentro del ámbito laboral"
+  },
+  {
+   "i": 61,
+   "col": "¿Sufriste o presenciaste situaciones de violencia y/o acoso en tu ámbito laboral?(podés marcar varias opciones)"
+  },
+  {
+   "i": 62,
+   "col": ""
+  },
+  {
+   "i": 63,
+   "col": ""
+  },
+  {
+   "i": 64,
+   "col": ""
+  },
+  {
+   "i": 65,
+   "col": ""
+  },
+  {
+   "i": 66,
+   "col": ""
+  },
+  {
+   "i": 67,
+   "col": ""
+  },
+  {
+   "i": 68,
+   "col": ""
+  },
+  {
+   "i": 69,
+   "col": "En caso de haber respondido que si a haber sufrido o presenciado situaciones de acoso o violencia, describi brevemente si la empresa tomó alguna medida al respecto y cual fue"
+  },
+  {
+   "i": 70,
+   "col": "¿Cuál es el compromiso que considerás tiene tu empresa con la diversidad, la equidad y la inclusión?Del 1 (una) estrella siendo \"nada\" a 5 (cinco) estrellas siendo \"Mucho\" Nivel de Compromiso"
+  },
+  {
+   "i": 71,
+   "col": "¿Que tan seguido considerás que tu trabajo es debidamente reconocido en los créditos de los proyectos en los que participás?"
+  },
+  {
+   "i": 72,
+   "col": "¡Gracias por participar de esta encuesta!"
+  },
+  {
+   "i": 73,
+   "col": "¡Gracias por participar! Tu respuesta ayuda a que logremos tener datos más claros sobre la industria.A continuacion podés dejarnos cualquier sugerencia o comentario que consideres se nos haya escapado o pueda mejorar la encuesta en futuras ediciones:"
+  }
+ ],
+ "2023": [
+  {
+   "i": 0,
+   "col": "Marca temporal"
+  },
+  {
+   "i": 1,
+   "col": "A. ¿Qué edad tenés?"
+  },
+  {
+   "i": 2,
+   "col": "B. En relación a mi género me identifico como:"
+  },
+  {
+   "i": 3,
+   "col": "C. ¿Qué pronombres utilizas más frecuentemente?"
+  },
+  {
+   "i": 4,
+   "col": "D. En cuanto a mi orientación sexual me identifico como:"
+  },
+  {
+   "i": 5,
+   "col": "E. Mi provincia de residencia actual es:"
+  },
+  {
+   "i": 6,
+   "col": "F. Si deseás podés especificar la ciudad:"
+  },
+  {
+   "i": 7,
+   "col": "G. Maximo nivel educativo alcanzado (completo/incompleto)"
+  },
+  {
+   "i": 8,
+   "col": "H. ¿Estás actualmente cursando ese nivel educativo?"
+  },
+  {
+   "i": 9,
+   "col": "I. ¿Esta formación fue específica para el desarrollo de videojuegos?"
+  },
+  {
+   "i": 10,
+   "col": "J. ¿Qué tipo de formación tuviste EXCLUSIVAMENTE en relación al desarrollo de videojuegos?"
+  },
+  {
+   "i": 11,
+   "col": "K. Esta/s institución/es de formación en videojuegos fue/fueron…"
+  },
+  {
+   "i": 12,
+   "col": "L. Institución/es donde realizaste dicha formación (relacionada al área de videojuegos):"
+  },
+  {
+   "i": 13,
+   "col": "M. Estado de la formación específica en videojuegos"
+  },
+  {
+   "i": 14,
+   "col": "N. Modalidad de Trabajo (marcar todas las que apliquen)"
+  },
+  {
+   "i": 15,
+   "col": "O. Forma de trabajo (considerando tu modalidad principal)"
+  },
+  {
+   "i": 16,
+   "col": "P. ¿Cuál es tu sueldo neto en pesos argentinos por hora?"
+  },
+  {
+   "i": 17,
+   "col": "Q. ¿Cuál es la principal moneda en la que percibís tu salario?"
+  },
+  {
+   "i": 18,
+   "col": "R. Tu salario ¿lo percibís con deducción impositiva? (te descuentan impuestos, obra social, jubilación, etc. Incluso si sos monotributista o autónomo)"
+  },
+  {
+   "i": 19,
+   "col": "S. ¿Cuál es el área de trabajo PRINCIPAL en la que te desempeñas actualmente? (una sola opción, la tarea principal)"
+  },
+  {
+   "i": 20,
+   "col": "T. ¿Cuáles son TODAS las Áreas de trabajo en las que te desempeñas actualmente? (respuesta múltiple, seleccioná todas las áreas en las que trabajás)"
+  },
+  {
+   "i": 21,
+   "col": "U. ¿Cuál es tu \"nivel\" de trabajo en tu puesto actual?"
+  },
+  {
+   "i": 22,
+   "col": "V. ¿Cuántos años de experiencia tenés en el área en el que te desarrollas? (en números)"
+  },
+  {
+   "i": 23,
+   "col": "W. ¿Cuál dirías que es tu nivel de conformidad con tu condición de contratación actual?"
+  },
+  {
+   "i": 24,
+   "col": "X. ¿Cuál dirías que es tu nivel de conformidad con tu sueldo actual?"
+  },
+  {
+   "i": 25,
+   "col": "Y. ¿Qué tan seguido considerás que tu trabajo es debidamente reconocido en los créditos de los proyectos en los que participás?"
+  },
+  {
+   "i": 26,
+   "col": "Z. La empresa/cliente/contratista para quién trabajás ¿paga tu obra social?"
+  },
+  {
+   "i": 27,
+   "col": "AA. La empresa/cliente/contratista para quién trabajás ¿respeta las licencias por días de estudio y/o examen?"
+  },
+  {
+   "i": 28,
+   "col": "AB. En el último año hubo un aumento sostenido de desvinculaciones en empresas relacionadas al sector videojuegos (#layoffs). ¿Tu situación laboral se vió afectada por esto en los últimos 6 meses?"
+  },
+  {
+   "i": 29,
+   "col": "AC. En el caso que tu situación laboral se haya visto afectada, por favor contanos tu experiencia y el comportamiento de tu empleador:"
+  },
+  {
+   "i": 30,
+   "col": "AD. ¿contás o contaste, en los últimos 6 meses, con alguno/s de los siguientes beneficios por parte de tu empresa/cliente/contratista? \nMarcar todas las que correspondan"
+  },
+  {
+   "i": 31,
+   "col": "AE. ¿Tenes personas a tu cargo? \nHijes, personas mayores, etc…"
+  },
+  {
+   "i": 32,
+   "col": "AF. Tu empresa o empleadores ¿contemplan licencia por enfermedad de las personas a cargo tuyo?"
+  },
+  {
+   "i": 33,
+   "col": "AG. Tu empresa o empleadores ¿respetan las licencias por adopción y nacimiento?"
+  },
+  {
+   "i": 34,
+   "col": "AH. ¿Recibís asignaciones familiares por las personas que tenés a tu cargo?"
+  },
+  {
+   "i": 35,
+   "col": "AI. Tu empresa o empleadores ¿cuenta con guardería o compensación afin?"
+  },
+  {
+   "i": 36,
+   "col": "AJ. Por priorizar o hacerte cargo de las tareas de cuidado ¿tuviste que rechazar oportunidades laborales o reducir tu carga laboral?"
+  },
+  {
+   "i": 37,
+   "col": "AK. ¿Alguna recomendación o punto que quieras destacar?"
+  },
+  {
+   "i": 38,
+   "col": "AL. En cuestiones de igualdad de género en torno a los salarios, dirías que la empresa/cliente/contratista para quién trabajás…"
+  },
+  {
+   "i": 39,
+   "col": "AM. ¿Considerás que la empresa/cliente/contratista para la que trabajás tiene en cuenta la diversidad e inclusión de género en el equipo de trabajo a la hora de contratar más personas?"
+  },
+  {
+   "i": 40,
+   "col": "AN. Los puestos liderazgo en tu empresa/cliente/contratista están a cargo, en su mayoría (50% o más) de:"
+  },
+  {
+   "i": 41,
+   "col": "AÑ. ¿Sufriste o presenciaste situaciones de violencia laboral (agresión física, acoso sexual, acoso psicológico)? Podés marcar varias opciones"
+  },
+  {
+   "i": 42,
+   "col": "AO. En caso de haber sufrido o presenciado situaciones de violencia laboral, ¿la empresa tomó alguna medida?"
+  },
+  {
+   "i": 43,
+   "col": "AP. En caso de haber respondido que la empresa sí tomó alguna medida al respecto, podés describirnos brevemente cual fue:"
+  },
+  {
+   "i": 44,
+   "col": "AQ. ¿Tu empresa/cliente/contratista tiene protocolo de género?"
+  },
+  {
+   "i": 45,
+   "col": "AR. Si respondiste que si, por favor describí brevemente en qué consiste y tu percepción sobre el mismo:"
+  },
+  {
+   "i": 46,
+   "col": "AS. ¿Considerás que la empresa/cliente/contratista para la que trabajás tiene en cuenta la diversidad e inclusión de género en el equipo de trabajo a la hora de contratar más personas?"
+  },
+  {
+   "i": 47,
+   "col": "A continuación podés dejarnos cualquier sugerencia o comentario que consideres que deberíamos tener en cuenta para mejorar la encuesta en futuras ediciones"
+  }
+ ],
+ "2024": [
+  {
+   "i": 0,
+   "col": "Marca temporal"
+  },
+  {
+   "i": 1,
+   "col": "A. ¿Qué edad tenés?"
+  },
+  {
+   "i": 2,
+   "col": "B. En relación a mi género me identifico como:"
+  },
+  {
+   "i": 3,
+   "col": "C. ¿Qué pronombres utilizas más frecuentemente?"
+  },
+  {
+   "i": 4,
+   "col": "D. En cuanto a mi orientación sexual me identifico como:"
+  },
+  {
+   "i": 5,
+   "col": "E. Mi provincia de residencia actual es:"
+  },
+  {
+   "i": 6,
+   "col": "F. Si deseás podés especificar la ciudad:"
+  },
+  {
+   "i": 7,
+   "col": "G. ¿Cuál es tu máximo nivel educativo alcanzado?"
+  },
+  {
+   "i": 8,
+   "col": "H. ¿Cuál es el estado de tu máximo nivel educativo alcanzado?"
+  },
+  {
+   "i": 9,
+   "col": "I. ¿Esta formación estuvo orientada especificamente a videojuegos?"
+  },
+  {
+   "i": 10,
+   "col": "J. ¿Qué tipo de formación tuviste EXCLUSIVAMENTE orientada a videojuegos?"
+  },
+  {
+   "i": 11,
+   "col": "K. Esta/s institución/es de formación en videojuegos fue/fueron…"
+  },
+  {
+   "i": 12,
+   "col": "L. Institución/es donde realizaste dicha formación (relacionada al área de videojuegos):"
+  },
+  {
+   "i": 13,
+   "col": "M. Estado de la formación específica en videojuegos"
+  },
+  {
+   "i": 14,
+   "col": "N. ¿Actualmente estás trabajando en la industria?"
+  },
+  {
+   "i": 15,
+   "col": "Ñ. Modalidad de Trabajo"
+  },
+  {
+   "i": 16,
+   "col": "O. Indicá cuál de todas es tu modalidad principal de trabajo"
+  },
+  {
+   "i": 17,
+   "col": "P. Forma de trabajo"
+  },
+  {
+   "i": 18,
+   "col": "Q. ¿Cuál es la principal moneda en la que percibís tu salario?"
+  },
+  {
+   "i": 19,
+   "col": "R. ¿Cuál es tu sueldo neto por hora? Indicá moneda/s y monto por hora."
+  },
+  {
+   "i": 20,
+   "col": "S. ¿Tu trabajo se encuentra registrado?"
+  },
+  {
+   "i": 21,
+   "col": "T. ¿Cuáles son TODAS las Áreas de trabajo en las que te desempeñas actualmente?"
+  },
+  {
+   "i": 22,
+   "col": "U. ¿Cuál es el área de trabajo PRINCIPAL en la que te desempeñas actualmente?"
+  },
+  {
+   "i": 23,
+   "col": "V. ¿Cuál es tu nivel de experiencia laboral en tu puesto principal?"
+  },
+  {
+   "i": 24,
+   "col": "W. ¿Cuántos años de experiencia tenés en el área en el que te desarrollas? (en números)"
+  },
+  {
+   "i": 25,
+   "col": "X. ¿Cuántos años de antigüedad total tenés en la industria de videojuegos, sin importar el rol o nivel de experiencia desempeñado?"
+  },
+  {
+   "i": 26,
+   "col": "Y. La IECC ¿paga tu obra social o prepaga?"
+  },
+  {
+   "i": 27,
+   "col": "Z.  La IECC ¿respeta las licencias por días de estudio y/o examen?"
+  },
+  {
+   "i": 28,
+   "col": "AA. ¿Tenés vacaciones pagas?"
+  },
+  {
+   "i": 29,
+   "col": "AB. La IECC ¿contempla licencias por motivos personales?"
+  },
+  {
+   "i": 30,
+   "col": "AC. ¿Contás o contaste con alguno de los siguientes beneficios por parte de tu IECC?"
+  },
+  {
+   "i": 31,
+   "col": "AD. ¿Cuál dirías que es tu nivel de conformidad con tu condición de contratación actual?"
+  },
+  {
+   "i": 32,
+   "col": "AE. ¿Cuál dirías que es tu nivel de conformidad con tu sueldo actual?"
+  },
+  {
+   "i": 33,
+   "col": "AF. ¿Qué tan seguido considerás que tu trabajo es debidamente reconocido en los créditos de los proyectos en los que participás?"
+  },
+  {
+   "i": 34,
+   "col": "AG. En el último año hubo un aumento sostenido de desvinculaciones en empresas relacionadas al sector videojuegos (#layoffs). ¿Tu situación contractual se vió afectada por esto durante el 2024?"
+  },
+  {
+   "i": 35,
+   "col": "AH. En el caso que tu situación contractual se haya visto afectada, por favor contanos tu experiencia y el comportamiento de tu empleador:"
+  },
+  {
+   "i": 36,
+   "col": "AI.  ¿Tenes personas a tu cargo?"
+  },
+  {
+   "i": 37,
+   "col": "AJ. La IECC ¿contempla licencia por enfermedad de las personas a cargo tuyo?"
+  },
+  {
+   "i": 38,
+   "col": "AK. La IECC ¿respeta las licencias por adopción y nacimiento?"
+  },
+  {
+   "i": 39,
+   "col": "AL. ¿Recibís asignaciones familiares por las personas que tenés a tu cargo?"
+  },
+  {
+   "i": 40,
+   "col": "AM. La IECC ¿cuenta con guardería o compensación afín?"
+  },
+  {
+   "i": 41,
+   "col": "AN.  Por priorizar o hacerte cargo de las tareas de cuidado ¿tuviste que rechazar oportunidades laborales o reducir tu carga laboral?"
+  },
+  {
+   "i": 42,
+   "col": "AÑ. Respecto a cuestiones de igualdad de género en torno a los salarios, dirías que la IECC:"
+  },
+  {
+   "i": 43,
+   "col": "AO. ¿Considerás que la IECC tiene en cuenta la diversidad e inclusión de género en el equipo de trabajo a la hora de contratar más personas?"
+  },
+  {
+   "i": 44,
+   "col": "AP. Los puestos de liderazgo de la IECC están, en su mayoría (50% o más), a cargo de:"
+  },
+  {
+   "i": 45,
+   "col": "AQ. En tu experiencia trabajando en videojuegos, ¿sufriste o presenciaste situaciones de violencia laboral (agresión física, acoso sexual, acoso psicológico)?"
+  },
+  {
+   "i": 46,
+   "col": "AR. En caso de haber sufrido o presenciado situaciones de violencia laboral, ¿La IECC para la cual trabajas o trabajaste tomó alguna medida?"
+  },
+  {
+   "i": 47,
+   "col": "AS. Si respondiste que sí, favor describí brevemente cuál fue:"
+  },
+  {
+   "i": 48,
+   "col": "AT. ¿La IECC tiene protocolo de género?"
+  },
+  {
+   "i": 49,
+   "col": "AU. Si respondiste que sí, por favor describí brevemente en qué consiste y tu percepción sobre el mismo:"
+  },
+  {
+   "i": 50,
+   "col": "AV. ¿Considerás que hay un compromiso explícito en la IECC para con la diversidad y la inclusión de género?"
+  },
+  {
+   "i": 51,
+   "col": "A continuación podés dejarnos cualquier sugerencia o comentario que consideres que deberíamos tener en cuenta para mejorar la encuesta en futuras ediciones"
+  }
+ ],
+ "2025": [
+  {
+   "i": 0,
+   "col": "Marca temporal"
+  },
+  {
+   "i": 1,
+   "col": "¿Actualmente estás trabajando en la industria?"
+  },
+  {
+   "i": 2,
+   "col": "2. ¿Qué edad tenés?"
+  },
+  {
+   "i": 3,
+   "col": "3. En relación a tu género te identiﬁcas como:"
+  },
+  {
+   "i": 4,
+   "col": "4. ¿En qué provincia / jurisdicción vivís actualmente?"
+  },
+  {
+   "i": 5,
+   "col": "5. Especiﬁcar localidad:"
+  },
+  {
+   "i": 6,
+   "col": "6. ¿En qué país naciste?"
+  },
+  {
+   "i": 7,
+   "col": "7. ¿Tenés personas a tu cargo?"
+  },
+  {
+   "i": 8,
+   "col": "8. ¿Cuál es tu máximo nivel educativo alcanzado?"
+  },
+  {
+   "i": 9,
+   "col": "9. ¿Cómo te formaste para trabajar en la industria de videojuegos?"
+  },
+  {
+   "i": 10,
+   "col": "10. ¿Finalizaste la carrera de grado?"
+  },
+  {
+   "i": 11,
+   "col": "11. La institución donde te formaste es/son..."
+  },
+  {
+   "i": 12,
+   "col": "12. En tu trayectoria formativa en VJ, ¿cursaste en alguna/s de las siguientes Instituciones?"
+  },
+  {
+   "i": 13,
+   "col": "13. ¿Cuántos trabajos tenés actualmente?"
+  },
+  {
+   "i": 14,
+   "col": "14. ¿Cuántos vinculados a videojuegos?"
+  },
+  {
+   "i": 15,
+   "col": "15. Ese trabajo lo haces..."
+  },
+  {
+   "i": 16,
+   "col": "16. ¿Cuál es la actividad de la empresa para la que trabajás exactamente? (¿A qué se dedica?)"
+  },
+  {
+   "i": 17,
+   "col": "17. ¿De qué origen es la empresa/institución/negocio o cliente principal para el que trabajás?"
+  },
+  {
+   "i": 18,
+   "col": "18. Aproximadamente, ¿cuántas personas incluyéndote a vos trabajan en dicha empresa/institución/negocio?"
+  },
+  {
+   "i": 19,
+   "col": "19. ¿Qué forma jurídica tiene la empresa/institución/negocio para la que trabajas?"
+  },
+  {
+   "i": 20,
+   "col": "20. ¿Cuáles son TODAS las Áreas de trabajo en las que te desempeñas actualmente?"
+  },
+  {
+   "i": 21,
+   "col": "21. ¿Cuál es el área de trabajo PRINCIPAL en la que te desempeñas actualmente?"
+  },
+  {
+   "i": 22,
+   "col": "22. ¿Cuál es tu nivel de experiencia laboral en tu puesto principal?"
+  },
+  {
+   "i": 23,
+   "col": "23. Tu puesto actual ¿implica responsabilidades de liderazgo o dirección sobre un equipo o área?"
+  },
+  {
+   "i": 24,
+   "col": "24. ¿Cuántos años de experiencia tenés en el área en el que te desarrollas?"
+  },
+  {
+   "i": 25,
+   "col": "25. ¿Cuántos años de antigüedad total tenés en la industria de videojuegos, sin importar el rol o nivel de experiencia desempeñado?"
+  },
+  {
+   "i": 26,
+   "col": "26. Tu trabajo actual lo realizas de manera..."
+  },
+  {
+   "i": 27,
+   "col": "27. Tu trabajo actual es"
+  },
+  {
+   "i": 28,
+   "col": "28. Habitualmente, ¿realizás horas extras?"
+  },
+  {
+   "i": 29,
+   "col": "29. ¿Qué  tipo de contrato firmaste por tu trabajo principal vinculado a videojuegos?"
+  },
+  {
+   "i": 30,
+   "col": "30. Por ese trabajo principal vinculado a videojuegos, ¿realizas o te realizan aportes jubilatorios?"
+  },
+  {
+   "i": 31,
+   "col": "31. Por ese trabajo pagás..."
+  },
+  {
+   "i": 32,
+   "col": "32. Por ese trabajo, tenés... [Aguinaldo]"
+  },
+  {
+   "i": 33,
+   "col": "32. Por ese trabajo, tenés... [Obra social]"
+  },
+  {
+   "i": 34,
+   "col": "32. Por ese trabajo, tenés... [Aseguradora de Riesgos del Trabajo (ART)]"
+  },
+  {
+   "i": 35,
+   "col": "32. Por ese trabajo, tenés... [Vacaciones pagas]"
+  },
+  {
+   "i": 36,
+   "col": "32. Por ese trabajo, tenés... [Horas extras pagas]"
+  },
+  {
+   "i": 37,
+   "col": "32. Por ese trabajo, tenés... [Feriados o días de descanso]"
+  },
+  {
+   "i": 38,
+   "col": "32. Por ese trabajo, tenés... [Días pagos por enfermedad]"
+  },
+  {
+   "i": 39,
+   "col": "32. Por ese trabajo, tenés... [Licencia paga por maternidad /paternidad]"
+  },
+  {
+   "i": 40,
+   "col": "32. Por ese trabajo, tenés... [Días pagos por estudio]"
+  },
+  {
+   "i": 41,
+   "col": "32. Por ese trabajo, tenés... [Licencias por enfermedad de personas a cargo]"
+  },
+  {
+   "i": 42,
+   "col": "32. Por ese trabajo, tenés... [Licencia por adopción]"
+  },
+  {
+   "i": 43,
+   "col": "32. Por ese trabajo, tenés... [Asignaciones familiares]"
+  },
+  {
+   "i": 44,
+   "col": "32. Por ese trabajo, tenés... [Guardería / compensación afín]"
+  },
+  {
+   "i": 45,
+   "col": "33. Por ese trabajo ¿contás con alguno de los siguientes beneﬁcios?  [Capacitaciones pagas o boniﬁcadas]"
+  },
+  {
+   "i": 46,
+   "col": "33. Por ese trabajo ¿contás con alguno de los siguientes beneﬁcios?  [Bonos adicionales al salario]"
+  },
+  {
+   "i": 47,
+   "col": "33. Por ese trabajo ¿contás con alguno de los siguientes beneﬁcios?  [Descuentos en servicios (gimnasio, supermercado, apps, etc)]"
+  },
+  {
+   "i": 48,
+   "col": "33. Por ese trabajo ¿contás con alguno de los siguientes beneﬁcios?  [Día de cumpleaños libre]"
+  },
+  {
+   "i": 49,
+   "col": "33. Por ese trabajo ¿contás con alguno de los siguientes beneﬁcios?  [Cobertura o boniﬁcación por Internet]"
+  },
+  {
+   "i": 50,
+   "col": "33. Por ese trabajo ¿contás con alguno de los siguientes beneﬁcios?  [Cobertura o boniﬁcacion en insumos de trabajo (silla, computadora, etc)]"
+  },
+  {
+   "i": 51,
+   "col": "33. Por ese trabajo ¿contás con alguno de los siguientes beneﬁcios?  [Cobertura o boniﬁcación de licencias de software]"
+  },
+  {
+   "i": 52,
+   "col": "33. Por ese trabajo ¿contás con alguno de los siguientes beneﬁcios?  [Prepaga]"
+  },
+  {
+   "i": 53,
+   "col": "34. ¿Hay algún otro beneficio o bonificación que recibas por tu trabajo principal en la industria de videojuegos que no hayamos mencionado?"
+  },
+  {
+   "i": 54,
+   "col": "35. ¿Cuál dirías que es tu nivel de conformidad con tu condición de contratación actual?"
+  },
+  {
+   "i": 55,
+   "col": "36. ¿Percibís algún subsidio o beca para el desarrollo de videojuegos?"
+  },
+  {
+   "i": 56,
+   "col": "37. Respecto a los salarios, ¿dirías que la empresa/institución/negocio respeta la equidad (igual tarea, igual salario)?"
+  },
+  {
+   "i": 57,
+   "col": "38. ¿En qué moneda/s cobras por tu trabajo?"
+  },
+  {
+   "i": 58,
+   "col": "Respuestas originales"
+  },
+  {
+   "i": 59,
+   "col": "39. ¿Cuál es tu sueldo en mano por hora o valor por hora de trabajo?\nIndicá moneda/s y monto por hora."
+  },
+  {
+   "i": 60,
+   "col": "Normalizada columna por hora USD x HORA"
+  },
+  {
+   "i": 61,
+   "col": "40. ¿Cuál dirías que es tu nivel de conformidad con tu sueldo actual?"
+  },
+  {
+   "i": 62,
+   "col": "41. Por priorizar o hacerte cargo de las tareas de cuidado ¿tuviste que rechazar oportunidades laborales o reducir tu carga laboral?"
+  },
+  {
+   "i": 63,
+   "col": "42. ¿Qué tan seguido considerás que tu trabajo es debidamente reconocido en  los créditos de los proyectos en los que participás?"
+  },
+  {
+   "i": 64,
+   "col": "43. ¿Te resulta difícil conciliar tus responsabilidades laborales con tu vida personal y familiar?"
+  },
+  {
+   "i": 65,
+   "col": "44. ¿Es tu jefe directo una mujer o un varón?"
+  },
+  {
+   "i": 66,
+   "col": "45. Los puestos de liderazgo de la empresa/institución/negocio están, en su mayoría a cargo de:"
+  },
+  {
+   "i": 67,
+   "col": "46. En tu lugar de trabajo, quienes tienen el mismo cargo/puesto que vos son:"
+  },
+  {
+   "i": 68,
+   "col": "47. Crees que tu identidad de género influye:"
+  },
+  {
+   "i": 69,
+   "col": "48. En tu experiencia trabajando en videojuegos, ¿sufriste o presenciaste situaciones de violencia laboral (agresión física, acoso sexual, acoso psicológico)?"
+  },
+  {
+   "i": 70,
+   "col": "En tu puesto de trabajo actual, en el último año, ¿sufriste o presenciaste ... [situaciones de agresión de tus jefes/ empleador/es?]"
+  },
+  {
+   "i": 71,
+   "col": "En tu puesto de trabajo actual, en el último año, ¿sufriste o presenciaste ... [situaciones de agresión de los/as clientes?]"
+  },
+  {
+   "i": 72,
+   "col": "En tu puesto de trabajo actual, en el último año, ¿sufriste o presenciaste ... [situaciones de agresión de tus compañeros/as?]"
+  },
+  {
+   "i": 73,
+   "col": "En tu puesto de trabajo actual, en el último año, ¿sufriste o presenciaste ... [situaciones de discriminación por discapacidad?]"
+  },
+  {
+   "i": 74,
+   "col": "En tu puesto de trabajo actual, en el último año, ¿sufriste o presenciaste ... [amenazas de despido y/o interrupción del trabajo?]"
+  },
+  {
+   "i": 75,
+   "col": "En tu puesto de trabajo actual, en el último año, ¿sufriste o presenciaste ... [situaciones de acoso sexual?]"
+  },
+  {
+   "i": 76,
+   "col": "En tu puesto de trabajo actual, en el último año, ¿sufriste o presenciaste ... [situaciones de acoso moral, hostigamiento y/o maltrato psicológico?]"
+  },
+  {
+   "i": 77,
+   "col": "50. En caso de haber sufrido o presenciado situaciones de violencia laboral,        \n¿La empresa/institución/negocio para la cual trabajas o trabajaste tomó alguna medida?"
+  },
+  {
+   "i": 78,
+   "col": "51. ¿La empresa/institución/negocio en la que trabajas tiene protocolo de género?"
+  },
+  {
+   "i": 79,
+   "col": "52. Se realizaron en la empresa en la que trabajas alguna de las siguientes acciones en los últimos 12 meses:"
+  },
+  {
+   "i": 80,
+   "col": "53. ¿Formás parte de alguna comunidad dentro de la industria?"
+  },
+  {
+   "i": 81,
+   "col": "54. ¿De cuál comunidad formás parte?"
+  },
+  {
+   "i": 82,
+   "col": "55. En una palabra, ¿qué asocias a la idea de “comunidad” en la industria?"
+  },
+  {
+   "i": 83,
+   "col": "56. Durante 2025, ¿participaste en alguna game jam?"
+  },
+  {
+   "i": 84,
+   "col": "57. ¿Participaste en el desarrollo de videojuegos publicados?"
+  },
+  {
+   "i": 85,
+   "col": "58. ¿Obtuviste algún tipo de ingreso o ganancia económica relacionada con la publicación de videojuegos  independientes?"
+  },
+  {
+   "i": 86,
+   "col": "A continuación podés dejarnos cualquier sugerencia o comentario que consideres que deberíamos tener en cuenta para mejorar la encuesta en futuras ediciones"
+  },
+  {
+   "i": 87,
+   "col": "Puntuación"
+  }
+ ]
+}

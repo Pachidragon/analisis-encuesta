@@ -1,0 +1,93 @@
+{
+  "dataset_version": "0.6.1",
+  "data_period": {
+    "inicio": "2022-05-06",
+    "fin": "2025-12-16"
+  },
+  "source_files": [
+    {
+      "wave": "2022a",
+      "file": "Datos_Encuesta de Trabajadores en Videojuegos de Argentina (Ene-May 2022) - RESPUESTAS (1a 2022).csv",
+      "sha256": "72470b2f1252ed423855cabc8586c927f99268a082d46c4792b0acc13f9e02e2",
+      "rows": 54,
+      "columns": 51,
+      "periodo_inicio": "2022-05-06",
+      "periodo_fin": "2022-06-17"
+    },
+    {
+      "wave": "2022b",
+      "file": "Datos_Encuesta de Trabajadores en Videojuegos de Argentina (Jun-Dic 2022) - Datos sin procesar.csv",
+      "sha256": "2607c97022a648b4c5392e4475771d1d6dec46c4c8923b2b36a1d80e3660e8bc",
+      "rows": 434,
+      "columns": 74,
+      "periodo_inicio": "2022-12-12",
+      "periodo_fin": "2023-01-11"
+    },
+    {
+      "wave": "2023",
+      "file": "Datos_Encuesta de Trabajadores en Videojuegos de Argentina (Ene-Jun 2023) - Respuestas de formulario 1.csv",
+      "sha256": "d12e336d08e2e7a944a95911c9c8625b7bf26d05e11a1ec361a934e807a8a1a8",
+      "rows": 229,
+      "columns": 48,
+      "periodo_inicio": "2023-08-07",
+      "periodo_fin": "2023-09-29"
+    },
+    {
+      "wave": "2024",
+      "file": "(respuestas) Encuesta Trabajadores en la Industria de Videojuegos Argentina 2024 - Respuestas de formulario 1.csv",
+      "sha256": "342a14826b4692e655bb6746cec2c08d0346bff8e429db8942e51da6b62e5fe2",
+      "rows": 610,
+      "columns": 52,
+      "periodo_inicio": "2024-10-01",
+      "periodo_fin": "2024-11-20"
+    },
+    {
+      "wave": "2025",
+      "file": "(Difusion respuestas) Encuesta Trabajadores en la Industria de Videojuegos Argentina 2025 - Respuestas de formulario 1.csv",
+      "sha256": "786f16958b080508e11a21db0e539e09b3e4208ef200b573ef2a6d358969c80b",
+      "rows": 501,
+      "columns": 88,
+      "periodo_inicio": "2025-11-04",
+      "periodo_fin": "2025-12-16"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "encuesta_wigar_wide.csv",
+      "rows": 1828,
+      "sha256": "ed11de0bfef286f86759564a484ff08df6d3cbb986275f63cb36232d2c606082"
+    },
+    {
+      "file": "encuesta_wigar_multiselect.csv",
+      "rows": 9126,
+      "sha256": "0395a7612cbe30046bef9c11d68f124568f0240598631c51fe05d58da5e078a9"
+    },
+    {
+      "file": "diccionario.csv",
+      "rows": 57,
+      "sha256": "effd3be741f0a38fa9b44f13aa6a10cf9d209da698057e9daff988bf5c0e40c7"
+    },
+    {
+      "file": "instituciones_formacion_2025.csv",
+      "rows": 53,
+      "sha256": "57eac642ae7d40fdcfe0f034c72edb16c59ca624a0ac2b99836bfed9e367afb9"
+    },
+    {
+      "file": "schema.json",
+      "sha256": "2edb7a04cb9689b0e9aecc90fa116d852394979c58603acc7091e9b212a12386"
+    },
+    {
+      "file": "tipo_cambio.csv",
+      "sha256": "d1cfbadc900bbed0e3e4e142f2373b742f950ee99fd3ae95cd970bf8250bffdd",
+      "rows": 5
+    },
+    {
+      "file": "tipo_cambio_diario.csv",
+      "sha256": "4f3c836382321567f6232503b77c2cdfdabfb1d0c9ead7c06707c6758c2c9baf"
+    }
+  ],
+  "fx_sources": {
+    "oficial": "https://api.argentinadatos.com/v1/cotizaciones/dolares/oficial",
+    "eur_usd": "https://api.frankfurter.app/"
+  }
+}

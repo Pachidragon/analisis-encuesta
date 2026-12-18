@@ -1,0 +1,20 @@
+# Crudo y privado
+bases de datos/
+internal/
+
+# Cachés de herramientas
+.ruff_cache/
+.pytest_cache/
+
+# Entorno
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+
+# OneDrive / sistema
+Thumbs.db
+desktop.ini
+.DS_Store

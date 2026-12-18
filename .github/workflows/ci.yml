@@ -1,0 +1,46 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Instalar
+        run: python -m pip install --upgrade pip ruff
+
+      - name: Lint
+        run: python -m ruff check .
+
+      # El repo público no incluye los CSV crudos por privacidad.
+      # El sitio se regenera desde data/ y los tests validan dataset + sitio.
+      - name: Generar sitio
+        run: python scripts/build_site.py
+
+      - name: Verificar que docs/ coincide con el build
+        run: |
+          git status --porcelain -- docs
+          test -z "$(git status --porcelain -- docs)"
+
+      - name: Tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Verificar hashes de salidas
+        run: python scripts/checksums.py --check

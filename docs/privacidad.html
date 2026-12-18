@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacidad · Encuesta WIGAR</title>
+  <meta name="description" content="Criterios de anonimización y privacidad del dataset público de la Encuesta WIGAR.">
+  <meta name="author" content="Encuesta WIGAR">
+  <meta name="theme-color" content="#1b0740">
+  <link rel="canonical" href="https://pachidragon.github.io/analisis-encuesta/privacidad.html">
+  <meta name="robots" content="noindex, nofollow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="Encuesta WIGAR">
+  <meta property="og:title" content="Privacidad · Encuesta WIGAR">
+  <meta property="og:description" content="Criterios de anonimización y privacidad del dataset público de la Encuesta WIGAR.">
+  <meta property="og:url" content="https://pachidragon.github.io/analisis-encuesta/privacidad.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Privacidad · Encuesta WIGAR">
+  <meta name="twitter:description" content="Criterios de anonimización y privacidad del dataset público de la Encuesta WIGAR.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <div class="dev-banner">🚧 Sitio en desarrollo · Versión de prueba, puede contener errores</div>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">Encuesta WIGAR</a>
+    <nav aria-label="Navegación principal"><a href="index.html">Tablero</a><a href="datasets.html">Datasets</a><a href="codebook.html">Codebook</a><a href="metodologia.html">Metodología</a><a href="privacidad.html" class="active" aria-current="page">Privacidad</a><a href="proceso.html">Proceso</a><a href="https://github.com/Pachidragon/analisis-encuesta">GitHub</a></nav>
+  </header>
+  <main id="contenido" tabindex="-1">
+    <section class="prose"><h1>Privacidad y anonimización</h1>
+<h2>Punto de partida</h2>
+<p>La encuesta se aplicó de forma anónima: no pide nombre, email ni teléfono. El proyecto publica resultados de forma abierta. Eso da una base razonable para publicar microdatos, pero <strong>anonimato no es lo mismo que consentimiento explícito para redistribuir cada fila</strong>. Por eso se aplica una política conservadora.</p>
+<h2>Qué se publica</h2>
+<ul>
+<li>Variables cerradas y homologadas: edad, género, provincia, educación, trabajo, salario y condiciones de trabajo.</li>
+<li><code>resp_id</code> consecutivo por ola (<code>2022a-0001</code>, etc.).</li>
+<li>Tabla larga de áreas, motivos de violencia, beneficios, vías de aprendizaje y acciones de género.</li>
+<li>Listado agregado de instituciones de formación 2025 (<code>data/instituciones_formacion_2025.csv</code>): solo nombre de institución y cantidad de menciones, sin <code>resp_id</code> ni cruces con otras variables.</li>
+<li>Categorías temáticas de la respuesta abierta breve sobre comunidad (<code>sentido_comunidad_h</code>): no se publica el texto original.</li>
+<li>Agregados y reporte de calidad.</li>
+</ul>
+<h2>Qué se remueve</h2>
+<ul>
+<li>Nombre de empresa u organización.</li>
+<li>Localidad.</li>
+<li>Rol o puesto en texto libre.</li>
+<li>Comentarios finales y cualquier respuesta abierta (incluido el texto original de “comunidad”; solo se publica su categoría temática agregada).</li>
+<li>Textos de violencia, layoffs y protocolos.</li>
+<li>Institución de formación por respuesta (solo se publica el listado agregado 2025, sin vínculo a <code>resp_id</code>).</li>
+<li>ID original del formulario.</li>
+<li>Timestamps exactos (solo se conserva la ola).</li>
+<li>Cualquier campo que permita reconstruir la identidad de una persona.</li>
+</ul>
+<h2>Riesgo residual</h2>
+<p>Aunque no haya identificadores directos, la combinación de edad, provincia, área, seniority y empresa (si se publicara) podría reidentificar a alguien en una industria chica. Por eso:</p>
+<ul>
+<li>no se publica empresa ni localidad;</li>
+<li>no se publica rol en texto;</li>
+<li>no se publican fechas exactas;</li>
+<li>en el Explorador de variables se muestra la tabla completa, incluidas las celdas con 1 a 4 casos: por decisión del proyecto se prioriza la transparencia y esas celdas se marcan en gris tenue y con asterisco;</li>
+<li>el explorador no publica <code>resp_id</code>, salario puntual ni texto libre, y sus cruces usan variables homologadas;</li>
+<li>una celda chica señala un caso posible pero no identifica a una persona por sí sola; el riesgo residual se asume y se documenta en <a href="decisiones.md"><code>decisiones.md</code></a>.</li>
+</ul>
+<h2><code>resp_id</code></h2>
+<p>Es un consecutivo por ola, generado por orden de fila. No es reversible y no se corresponde con el ID original del formulario.</p>
+<h2>Contacto</h2>
+<p>Si encontrás un dato que podría identificar a una persona, abrí un issue en el repositorio o escribí al maintainer. El dato se revisa y, si corresponde, se remueve en la siguiente versión.</p>
+<h2>Compromiso</h2>
+<ul>
+<li>Los CSV crudos no se publican.</li>
+<li>El dataset público se regenera desde el ETL con la lista de columnas permitidas.</li>
+<li>Los tests de privacidad fallan si aparece una columna prohibida o un email.</li>
+</ul></section>
+  </main>
+  <footer>
+    <p>v0.6.1 · Datos CC BY 4.0 · Código MIT · <a href="https://github.com/Pachidragon/analisis-encuesta">Repositorio</a><br>Desarrollado por Paz Rozen. Se han utilizado modelos de IA para el desarrollo; podés consultar su uso <a href="modelos.html">aquí</a>.</p>
+    <p><a href="decisiones.html">Decisiones</a> · <a href="modelos.html">Modelos</a> · <a href="glosario.html">Glosario</a></p>
+  </footer>
+</body>
+</html>

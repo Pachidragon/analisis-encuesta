@@ -1,0 +1,349 @@
+{
+  "name": "encuesta_wigar_wide",
+  "version": "0.6.1",
+  "description": "Encuesta a trabajadores de la industria de videojuegos de Argentina (2022-2025).",
+  "fields": [
+    {
+      "name": "resp_id",
+      "type": "string",
+      "description": "Identificador anónimo de respuesta",
+      "values": "ola + consecutivo"
+    },
+    {
+      "name": "ola",
+      "type": "string",
+      "description": "Ola de la encuesta",
+      "values": "2022a | 2022b | 2023 | 2024 | 2025"
+    },
+    {
+      "name": "calidad_ola",
+      "type": "string",
+      "description": "Calidad global de la ola",
+      "values": "alta | media | baja"
+    },
+    {
+      "name": "respuesta_completa",
+      "type": "boolean",
+      "description": "Respuesta completa",
+      "values": "true | false"
+    },
+    {
+      "name": "trabaja_industria",
+      "type": "boolean",
+      "description": "Trabaja o trabajó en la industria",
+      "values": "true | false | vacío"
+    },
+    {
+      "name": "situacion_laboral",
+      "type": "string",
+      "description": "Situación laboral",
+      "values": "trabaja | trabajo_reciente | no_trabaja | no_sabe"
+    },
+    {
+      "name": "edad",
+      "type": "number",
+      "description": "Edad en años",
+      "values": "14-100"
+    },
+    {
+      "name": "grupo_etario",
+      "type": "string",
+      "description": "Grupo etario",
+      "values": "<25 | 25-29 | 30-34 | 35-39 | 40-44 | 45+"
+    },
+    {
+      "name": "genero",
+      "type": "string",
+      "description": "Género declarado (categoría)",
+      "values": "categorías reconocidas | otro"
+    },
+    {
+      "name": "genero_h",
+      "type": "string",
+      "description": "Género homologado",
+      "values": "mujer_cis | mujer_trans | varon_cis | varon_trans | no_binario | prefiero_no_decir | otro"
+    },
+    {
+      "name": "provincia_h",
+      "type": "string",
+      "description": "Provincia homologada",
+      "values": "CABA | Buenos Aires | Córdoba | ... | Exterior"
+    },
+    {
+      "name": "nivel_educativo_h",
+      "type": "string",
+      "description": "Máximo nivel educativo",
+      "values": "secundario | terciario | universitario | terciario_universitario | posgrado | primario | otro"
+    },
+    {
+      "name": "estado_educativo_h",
+      "type": "string",
+      "description": "Estado del nivel educativo",
+      "values": "completo | incompleto | cursando | vacío"
+    },
+    {
+      "name": "estado_formacion_vj_h",
+      "type": "string",
+      "description": "Estado de la formación de grado en videojuegos",
+      "values": "completa | en_curso | interrumpida | no_aplica | vacío"
+    },
+    {
+      "name": "tipo_institucion_formacion_h",
+      "type": "string",
+      "description": "Tipo de institución de formación",
+      "values": "publica | privada | mixta | no_aplica | vacío"
+    },
+    {
+      "name": "personas_a_cargo",
+      "type": "boolean",
+      "description": "Tiene personas a cargo",
+      "values": "true | false | vacío"
+    },
+    {
+      "name": "relacion_trabajo_h",
+      "type": "string",
+      "description": "Relación de trabajo",
+      "values": "dependencia | freelance | mixto | pasantia | practica | otro | no_aplica"
+    },
+    {
+      "name": "jornada_h",
+      "type": "string",
+      "description": "Jornada",
+      "values": "full_time | part_time | mixto | vacío"
+    },
+    {
+      "name": "presencialidad_h",
+      "type": "string",
+      "description": "Presencialidad",
+      "values": "remoto | hibrido | presencial | no_aplica | vacío"
+    },
+    {
+      "name": "area_principal_h",
+      "type": "string",
+      "description": "Área principal",
+      "values": "desarrollo | arte | game_design | management | sonido | qa | ensenanza | marketing | rrhh | esports | streaming | letras | otro"
+    },
+    {
+      "name": "seniority_h",
+      "type": "string",
+      "description": "Seniority",
+      "values": "trainee | junior | semi_senior | senior | lead | direccion | no_aplica | otro"
+    },
+    {
+      "name": "liderazgo_h",
+      "type": "string",
+      "description": "Liderazgo del puesto",
+      "values": "no | lider | manager | direccion"
+    },
+    {
+      "name": "liderazgo_genero_h",
+      "type": "string",
+      "description": "Quién ocupa los puestos de liderazgo",
+      "values": "varones | mujeres | otras | balanceado | no_sabe | no_aplica"
+    },
+    {
+      "name": "anios_experiencia",
+      "type": "number",
+      "description": "Años de experiencia en el área",
+      "values": "0-60"
+    },
+    {
+      "name": "antiguedad_industria",
+      "type": "number",
+      "description": "Años de antigüedad en la industria",
+      "values": "0-60"
+    },
+    {
+      "name": "situacion_registro_h",
+      "type": "string",
+      "description": "Situación de registro",
+      "values": "registrado | parcial | no_registrado | no_sabe | no_aplica"
+    },
+    {
+      "name": "tipo_contrato_h",
+      "type": "string",
+      "description": "Tipo de contrato",
+      "values": "sin_contrato | indeterminado | proyecto | plazo_fijo"
+    },
+    {
+      "name": "actividad_empresa_h",
+      "type": "string",
+      "description": "Actividad de la empresa, institución o cliente",
+      "values": "estudio_videojuegos | software_servicios_informaticos | educacion | audiovisual | marketing_publicidad | otros | esports | medios_comunicacion | localizacion | vacío"
+    },
+    {
+      "name": "origen_empresa_h",
+      "type": "string",
+      "description": "Origen de la empresa, institución o cliente",
+      "values": "nacional | extranjero | mixto | publico | vacío"
+    },
+    {
+      "name": "tipo_aporte_h",
+      "type": "string",
+      "description": "Tipo de aporte según situación contractual",
+      "values": "monotributo | autonomo | caja_provincial | ninguna | vacío"
+    },
+    {
+      "name": "aportes_jubilatorios_h",
+      "type": "string",
+      "description": "Realiza o le realizan aportes jubilatorios",
+      "values": "si | no | vacío"
+    },
+    {
+      "name": "horas_extras_h",
+      "type": "string",
+      "description": "Realiza horas extras habitualmente",
+      "values": "si | no | vacío"
+    },
+    {
+      "name": "multiempleo",
+      "type": "boolean",
+      "description": "Tiene más de un trabajo",
+      "values": "true | false"
+    },
+    {
+      "name": "moneda",
+      "type": "string",
+      "description": "Moneda principal del salario",
+      "values": "ARS | USD | EUR | CAD | Cripto | Mixto | No cobra | vacío"
+    },
+    {
+      "name": "salary_source",
+      "type": "string",
+      "description": "Fuente del salario",
+      "values": "2022a_neto_mensual | 2022a_bruto_mensual | 2022b_hora_ars | 2023_hora_ars | 2024_texto | 2025_texto"
+    },
+    {
+      "name": "salary_hours_assumed",
+      "type": "boolean",
+      "description": "Horas asumidas para pasar de mensual a hora",
+      "values": "true | false"
+    },
+    {
+      "name": "fx_oficial",
+      "type": "number",
+      "description": "Tipo de cambio oficial del período (ARS/USD)",
+      "values": "ARS por USD"
+    },
+    {
+      "name": "eur_usd",
+      "type": "number",
+      "description": "Tipo de cambio EUR/USD del período",
+      "values": "USD por EUR"
+    },
+    {
+      "name": "salary_usd_hour_oficial",
+      "type": "number",
+      "description": "Salario en USD/hora",
+      "values": "USD/hora"
+    },
+    {
+      "name": "salary_usd_hour_clean_oficial",
+      "type": "number",
+      "description": "Salario en USD/hora limpio",
+      "values": "USD/hora"
+    },
+    {
+      "name": "salary_flag",
+      "type": "string",
+      "description": "Calidad del salario",
+      "values": "ok | missing | no_salario | unparseable | outlier | moneda_no_soportada | crypto_sin_monto | sin_fx"
+    },
+    {
+      "name": "salary_usd_hour_equipo_2025",
+      "type": "number",
+      "description": "Salario USD/hora normalizado por el equipo (2025)",
+      "values": "USD/hora"
+    },
+    {
+      "name": "conformidad_sueldo_1_5",
+      "type": "number",
+      "description": "Conformidad con el sueldo (1-5)",
+      "values": "1 | 2 | 3 | 4 | 5"
+    },
+    {
+      "name": "conformidad_contratacion_1_5",
+      "type": "number",
+      "description": "Conformidad con la condición contractual (1-5)",
+      "values": "1 | 2 | 3 | 4 | 5 | vacío"
+    },
+    {
+      "name": "equidad_salarial_h",
+      "type": "string",
+      "description": "Percepción de equidad salarial",
+      "values": "si | no | no_sabe | no_aplica | vacío"
+    },
+    {
+      "name": "obra_social_h",
+      "type": "string",
+      "description": "Obra social o prepaga pagada por el empleador",
+      "values": "si | parcial | no | no_sabe | no_aplica | vacío"
+    },
+    {
+      "name": "conciliacion_dificil",
+      "type": "string",
+      "description": "Le resulta difícil conciliar trabajo y vida personal",
+      "values": "dificil | no_dificil"
+    },
+    {
+      "name": "protocolo_genero_h",
+      "type": "string",
+      "description": "Protocolo de género",
+      "values": "si | no | no_sabe"
+    },
+    {
+      "name": "violencia",
+      "type": "boolean",
+      "description": "Sufrió o presenció violencia laboral",
+      "values": "true | false | vacío"
+    },
+    {
+      "name": "violencia_count",
+      "type": "number",
+      "description": "Cantidad de motivos de violencia",
+      "values": "0-N"
+    },
+    {
+      "name": "comunidad",
+      "type": "boolean",
+      "description": "Forma parte de una comunidad de la industria",
+      "values": "true | false"
+    },
+    {
+      "name": "game_jam_h",
+      "type": "string",
+      "description": "Participación en game jams 2025",
+      "values": "no | 1_2 | 3_5 | 6_mas"
+    },
+    {
+      "name": "juegos_publicados_h",
+      "type": "string",
+      "description": "Particip? en el desarrollo de juegos publicados",
+      "values": "no | dependencia | independiente | ambos"
+    },
+    {
+      "name": "ingresos_publicacion_h",
+      "type": "string",
+      "description": "Ingresos por publicación de videojuegos",
+      "values": "no_ingresos | no_participo | esporadicos | regulares"
+    },
+    {
+      "name": "sentido_comunidad_h",
+      "type": "string",
+      "description": "Sentido asociado a la idea de comunidad",
+      "values": "apoyo | colaboracion | pertenencia | redes | aprendizaje | critica | ns_nc | otro | vacío"
+    },
+    {
+      "name": "beneficios_count",
+      "type": "number",
+      "description": "Cantidad de beneficios laborales",
+      "values": "0-N | vacío"
+    },
+    {
+      "name": "tiene_beneficios",
+      "type": "boolean",
+      "description": "Tiene beneficios laborales",
+      "values": "true | false | vacío"
+    }
+  ]
+}
